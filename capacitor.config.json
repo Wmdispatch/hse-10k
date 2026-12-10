@@ -1,0 +1,11 @@
+{
+  "appId": "com.wmdispatch.hse10k",
+  "appName": "HSE 10K",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#191B15"
+  }
+}

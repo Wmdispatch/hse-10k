@@ -1,0 +1,122 @@
+[
+ {
+  "batchId": "BATCH-000-PILOT",
+  "name": "CSM5 verified batch",
+  "sourceDoc": "Saudi Aramco Construction Safety Manual",
+  "idRange": "HSE-00001 to HSE-00050",
+  "targetCount": 49,
+  "loadedCount": 49,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-001",
+  "name": "CSM5 verified batch",
+  "sourceDoc": "Saudi Aramco Construction Safety Manual",
+  "idRange": "HSE-00051 to HSE-00550",
+  "targetCount": 489,
+  "loadedCount": 489,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-002",
+  "name": "SH25 verified batch",
+  "sourceDoc": "Saudi Aramco Safety Handbook",
+  "idRange": "HSE-05003 to HSE-05500",
+  "targetCount": 405,
+  "loadedCount": 405,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-003",
+  "name": "CSM5 verified batch",
+  "sourceDoc": "Saudi Aramco Construction Safety Manual",
+  "idRange": "HSE-00551 to HSE-01050",
+  "targetCount": 485,
+  "loadedCount": 485,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-004",
+  "name": "CSM5 verified batch",
+  "sourceDoc": "Saudi Aramco Construction Safety Manual",
+  "idRange": "HSE-01051 to HSE-01550",
+  "targetCount": 445,
+  "loadedCount": 445,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-005",
+  "name": "SSMS verified batch",
+  "sourceDoc": "Saudi Aramco Suppliers Safety Management System",
+  "idRange": "HSE-06202 to HSE-06700",
+  "targetCount": 460,
+  "loadedCount": 460,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-006",
+  "name": "HSG150 verified batch",
+  "sourceDoc": "Health and Safety in Construction (HSG150)",
+  "idRange": "HSE-10001 to HSE-10500",
+  "targetCount": 495,
+  "loadedCount": 495,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-007",
+  "name": "SAH verified batch",
+  "sourceDoc": "Saudi Aramco South Area Quick Safety Reference Book",
+  "idRange": "HSE-07201 to HSE-07281",
+  "targetCount": 76,
+  "loadedCount": 76,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-008",
+  "name": "QS verified batch",
+  "sourceDoc": "Introduction to Saudi Aramco Quality Standard and Quality Requirements",
+  "idRange": "HSE-09151 to HSE-09254",
+  "targetCount": 85,
+  "loadedCount": 85,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-009",
+  "name": "PTF verified batch",
+  "sourceDoc": "Saudi Aramco Ports and Terminals Rules, Regulations and General Information - Forms and Documents",
+  "idRange": "HSE-09451 to HSE-09502",
+  "targetCount": 49,
+  "loadedCount": 49,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-010",
+  "name": "MSG verified batch",
+  "sourceDoc": "Material Supplier Guide",
+  "idRange": "HSE-09703 to HSE-09714",
+  "targetCount": 8,
+  "loadedCount": 8,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ },
+ {
+  "batchId": "BATCH-011",
+  "name": "DBA verified batch",
+  "sourceDoc": "Doing Business with Saudi Aramco",
+  "idRange": "HSE-09851 to HSE-09862",
+  "targetCount": 12,
+  "loadedCount": 12,
+  "status": "approved",
+  "updated": "10 Dec 2026"
+ }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "DOC-01",
+    "title": "CSM 5th Edition - Construction Safety Manual (2011)",
+    "filename": "CSM_5thEdition Construction Safety Manual - 5th Edition (2011).pdf",
+    "category": "Core HSE",
+    "edition": "5th Edition (2011)",
+    "size": "35.5 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Primary MCQ Source",
+    "notes": "Diagram-heavy master construction safety standard."
+  },
+  {
+    "id": "DOC-02",
+    "title": "ARAMCO Safety Handbook (5th Edition, 2025)",
+    "filename": "ARAMCO Safety Handbook - (5th Edition, 2025).pdf",
+    "category": "Core HSE",
+    "edition": "5th Edition (2025)",
+    "size": "1.5 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Primary MCQ Source",
+    "notes": "Updated corporate safety handbook; flag any threshold differences vs. 2011 CSM."
+  },
+  {
+    "id": "DOC-03",
+    "title": "ARAMCO Handbook New - South Area Booklet (LH)",
+    "filename": "ARAMCO HANDBOOK NEW - South Area booklet (LH).pdf",
+    "category": "Core HSE",
+    "edition": "South Area Booklet",
+    "size": "8.9 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Primary MCQ Source",
+    "notes": "Area-specific safety requirements and field booklet."
+  },
+  {
+    "id": "DOC-04",
+    "title": "Saudi Aramco Suppliers Safety Management System (SSMS)",
+    "filename": "saudi-aramco-suppliers-safety-management-system-ssms.pdf",
+    "category": "Core HSE",
+    "edition": "SSMS Current",
+    "size": "4.9 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Primary MCQ Source",
+    "notes": "Contractor and supplier safety management framework."
+  },
+  {
+    "id": "DOC-05",
+    "title": "Saudi Aramco Scaffolding Standard",
+    "filename": "Saudi-Arabian-Oil-Saudi-Aramco-Scaffolding-Standard.pdf",
+    "category": "Core HSE",
+    "edition": "Standard Extract",
+    "size": "0.15 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Primary MCQ Source",
+    "notes": "Focused scaffolding specification; cross-check against CSM Section II-2."
+  },
+  {
+    "id": "DOC-06",
+    "title": "The Art of Safety",
+    "filename": "art-of-safety.pdf",
+    "category": "Core HSE",
+    "edition": "Illustrated Edition",
+    "size": "38.6 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Primary MCQ Source",
+    "notes": "High-resolution illustrated safety culture and leadership volume."
+  },
+  {
+    "id": "DOC-07",
+    "title": "HSE Forms Pack (02b Compressed)",
+    "filename": "02b--forms-compressed.pdf",
+    "category": "Forms & Quality",
+    "edition": "Forms Compendium",
+    "size": "6.6 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Supporting Reference",
+    "notes": "Verify scan legibility on embedded form fields."
+  },
+  {
+    "id": "DOC-08",
+    "title": "Introduction to Saudi Aramco Quality Standard & Requirements",
+    "filename": "Introduction-To-Saudi-Aramco-Quality-Standard-And-Quality-Requirements.pdf",
+    "category": "Forms & Quality",
+    "edition": "Quality Guide",
+    "size": "2.8 MB",
+    "status": "Pending Visual Audit",
+    "scope": "Supporting Reference",
+    "notes": "Quality standard orientation and compliance overview."
+  },
+  {
+    "id": "DOC-09",
+    "title": "Doing Business with Saudi Aramco",
+    "filename": "doing-business-with-saudi-aramco.pdf",
+    "category": "Forms & Quality",
+    "edition": "Supplier Guide",
+    "size": "3.0 MB",
+    "status": "Catalogued",
+    "scope": "Supporting Reference",
+    "notes": "General contractor onboarding and commercial governance."
+  },
+  {
+    "id": "DOC-10",
+    "title": "Saudi Aramco Supplier Guide",
+    "filename": "saudiaramco_supplierguide.pdf",
+    "category": "Forms & Quality",
+    "edition": "Supplier Guide",
+    "size": "1.1 MB",
+    "status": "Catalogued",
+    "scope": "Supporting Reference",
+    "notes": "Supplier portal requirements and compliance workflow."
+  },
+  {
+    "id": "DOC-11",
+    "title": "SAP Ariba Suppliers Technical Guide",
+    "filename": "sap-ariba-suppliers-technical-guide2.pdf",
+    "category": "Forms & Quality",
+    "edition": "Technical Guide 2",
+    "size": "6.2 MB",
+    "status": "Catalogued",
+    "scope": "Reference Only",
+    "notes": "Procurement platform guide."
+  },
+  {
+    "id": "DOC-12",
+    "title": "SA-9676 OOK Manufacturer Registration Form",
+    "filename": "sa-9676-ook-manufacturer-registration-form.pdf",
+    "category": "Forms & Quality",
+    "edition": "Form SA-9676",
+    "size": "0.3 MB",
+    "status": "Catalogued",
+    "scope": "Reference Only",
+    "notes": "Out-of-Kingdom manufacturer registration form."
+  },
+  {
+    "id": "DOC-13",
+    "title": "Delivery Incoterms Reference",
+    "filename": "Delivery-Incoterms.pdf",
+    "category": "Forms & Quality",
+    "edition": "Logistics Guide",
+    "size": "0.6 MB",
+    "status": "Catalogued",
+    "scope": "Reference Only",
+    "notes": "Commercial shipping terms reference."
+  },
+  {
+    "id": "DOC-14",
+    "title": "Saudi Aramco Sustainability Report 2025",
+    "filename": "2025-saudi-aramco-sustainability-report-full-en.pdf",
+    "category": "Corporate & ESG",
+    "edition": "2025 Full EN",
+    "size": "10.2 MB",
+    "status": "Catalogued",
+    "scope": "Corporate ESG",
+    "notes": "Latest corporate safety, emissions, and sustainability metrics."
+  },
+  {
+    "id": "DOC-15",
+    "title": "Saudi Aramco Sustainability Report 2021",
+    "filename": "saudi-aramco-sustainability-report-2021-en.pdf",
+    "category": "Corporate & ESG",
+    "edition": "2021 EN",
+    "size": "7.1 MB",
+    "status": "Supersede Flag",
+    "scope": "Historical Reference",
+    "notes": "Older edition compared to 2025 Sustainability Report."
+  },
+  {
+    "id": "DOC-16",
+    "title": "Saudi Aramco Annual Report 2025",
+    "filename": "saudi-aramco-ara-2025-english Annual Report 2025.pdf",
+    "category": "Corporate & ESG",
+    "edition": "2025 Annual",
+    "size": "17.7 MB",
+    "status": "Catalogued",
+    "scope": "Corporate ESG",
+    "notes": "Annual corporate operations and safety performance report."
+  },
+  {
+    "id": "DOC-17",
+    "title": "Saudi Aramco Annual Report 2020",
+    "filename": "saudi-aramco-ara-2020-english.pdf",
+    "category": "Corporate & ESG",
+    "edition": "2020 Annual",
+    "size": "9.8 MB",
+    "status": "Supersede Flag",
+    "scope": "Historical Reference",
+    "notes": "Historical annual report."
+  },
+  {
+    "id": "DOC-18",
+    "title": "Saudi Aramco H1 2026 Interim Report",
+    "filename": "saudi-aramco-h1-2026-interim-report-english.pdf",
+    "category": "Corporate & ESG",
+    "edition": "H1 2026",
+    "size": "2.5 MB",
+    "status": "Catalogued",
+    "scope": "Corporate ESG",
+    "notes": "Interim corporate report."
+  }
+]

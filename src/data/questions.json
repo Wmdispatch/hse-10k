@@ -1,0 +1,98 @@
+[
+  {
+    "id": "PREVIEW-001", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Scaffolding Standards", "subtopic": "Scaffold Tags", "difficulty": "Basic",
+    "question": "What is the maximum validity of a green scaffold tag?",
+    "options": ["24 hours", "One week", "Two weeks", "Until the scaffold is dismantled"],
+    "correct_option_index": 2,
+    "explanation": "A green tag shows the scaffold was complete, inspected and safe at the time of inspection. It must be renewed by re-inspection at least every two weeks.",
+    "source_abbr": "SCAFF", "source_document_title": "GI 8.001 Safety Requirements for Scaffolds", "revision": "GI 8.001, issued 06/28/04",
+    "section": "Sec. 2.20", "page": "3", "pdf_page": "3",
+    "source_quote": "A green scaffold tag is valid for a maximum of two weeks.",
+    "review_status": "ai_verified"
+  },
+  {
+    "id": "PREVIEW-002", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Scaffolding Standards", "subtopic": "Initial Inspection and Tagging", "difficulty": "Intermediate",
+    "question": "Above what height must a scaffold be inspected by both a certified Scaffold Supervisor and a separate certified Scaffold Inspector?",
+    "options": ["1.8 m (6 ft)", "6 m (20 ft)", "12.2 m (40 ft)", "38 m (125 ft)"],
+    "correct_option_index": 1,
+    "explanation": "Scaffolds over 6 m (20 ft) tall, and all Special Scaffolds, need a second inspection by a certified Scaffold Inspector who is not the Supervisor for that scaffold.",
+    "source_abbr": "SCAFF", "source_document_title": "GI 8.001 Safety Requirements for Scaffolds", "revision": "GI 8.001, issued 06/28/04",
+    "section": "Sec. 6.4", "page": "9", "pdf_page": "9",
+    "source_quote": "Scaffolds over 6 meters (20 feet) tall and Special Scaffolds shall also be inspected by a certified Scaffold Inspector (who is not the Supervisor for that scaffold).",
+    "review_status": "ai_verified"
+  },
+  {
+    "id": "PREVIEW-003", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Scaffolding Standards", "subtopic": "Certification", "difficulty": "Basic",
+    "question": "How often must Certified Scaffold Supervisors and Inspectors be re-tested and re-certified?",
+    "options": ["Every year", "Every two years", "Every three years", "Every five years"],
+    "correct_option_index": 2,
+    "explanation": "Scaffold Supervisor and Inspector certifications expire three years after issue, so holders must be re-tested and re-certified every three years.",
+    "source_abbr": "SCAFF", "source_document_title": "GI 8.001 Safety Requirements for Scaffolds", "revision": "GI 8.001, issued 06/28/04",
+    "section": "Sec. 11.6", "page": "15", "pdf_page": "15",
+    "source_quote": "Certifications expire three (3) years after the date of issue.",
+    "review_status": "ai_verified"
+  },
+  {
+    "id": "PREVIEW-004", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Working at Height", "subtopic": "Anchor Points and Lifelines", "difficulty": "Intermediate",
+    "question": "What load must an anchor point for a personal fall arrest system be able to support safely?",
+    "options": ["1,000 kg (2,205 lb)", "1,500 kg (3,300 lb)", "2,268 kg (5,000 lb)", "3,500 kg (7,700 lb)"],
+    "correct_option_index": 2,
+    "explanation": "The Handbook requires anchor points that can safely support 2,268 kg (5,000 lb), about the weight of a car.",
+    "source_abbr": "SH25", "source_document_title": "Saudi Aramco Safety Handbook", "revision": "5th Edition (2025)",
+    "section": "Fall Protection, Anchor Points and Lifelines, item 1", "page": "56", "pdf_page": "58",
+    "source_quote": "Use anchor points that can safely support 2,268 kg (5,000 lb) – about the weight of a car.",
+    "review_status": "ai_verified"
+  },
+  {
+    "id": "PREVIEW-005", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Working at Height", "subtopic": "Anchor Points and Lifelines", "difficulty": "Basic",
+    "question": "How many people may be attached to a vertical lifeline at one time?",
+    "options": ["One", "Two", "Three", "As many as the lifeline rating allows"],
+    "correct_option_index": 0,
+    "explanation": "Only one person may be attached to a vertical lifeline at a time. Up to three may share a horizontal lifeline between anchor points unless it is designed for more.",
+    "source_abbr": "SH25", "source_document_title": "Saudi Aramco Safety Handbook", "revision": "5th Edition (2025)",
+    "section": "Fall Protection, Anchor Points and Lifelines, item 8", "page": "56", "pdf_page": "58",
+    "source_quote": "Attach only one person at a time to a vertical lifeline.",
+    "review_status": "ai_verified"
+  },
+  {
+    "id": "PREVIEW-006", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Working at Height", "subtopic": "Personal Fall Arrest Systems", "difficulty": "Intermediate",
+    "question": "When may a safety belt be used?",
+    "options": ["As part of a fall arrest system below 3 m", "Only when climbing poles or tree trunks", "Whenever a shock-absorbing lanyard is attached", "Inside aerial lifts"],
+    "correct_option_index": 1,
+    "explanation": "Safety belts must never be part of a fall arrest system. Their only permitted use is climbing poles or tree trunks.",
+    "source_abbr": "SH25", "source_document_title": "Saudi Aramco Safety Handbook", "revision": "5th Edition (2025)",
+    "section": "Fall Protection, Personal Fall Arrest Systems, item 9", "page": "55", "pdf_page": "57",
+    "source_quote": "Do not use safety belts as parts of a fall arrest system. Only use safety belts when climbing poles or tree trunks.",
+    "review_status": "ai_verified"
+  },
+  {
+    "id": "PREVIEW-007", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Working at Height", "subtopic": "Fall Protection", "difficulty": "Basic",
+    "question": "From what fall height must a person be protected by an approved fall protection system?",
+    "options": ["More than 1.2 m (4 ft)", "More than 1.8 m (6 ft)", "More than 2.4 m (8 ft)", "More than 3 m (10 ft)"],
+    "correct_option_index": 1,
+    "explanation": "Anyone who could fall more than 1.8 m (6 ft) must be protected by guardrails or a personal fall arrest system.",
+    "source_abbr": "SH25", "source_document_title": "Saudi Aramco Safety Handbook", "revision": "5th Edition (2025)",
+    "section": "Fall Protection", "page": "54", "pdf_page": "56",
+    "source_quote": "Each person who could fall more than 1.8 m (6 ft) must be protected from falling by an approved fall protection system.",
+    "review_status": "ai_verified"
+  },
+  {
+    "id": "PREVIEW-008", "batch": "PREVIEW", "category": "Core HSE",
+    "topic": "Excavations & Trenching", "subtopic": "Excavation Access", "difficulty": "Advanced",
+    "question": "In an occupied excavation, what is the maximum lateral travel distance to a ladder, and how far must the ladder extend above the top of the wall?",
+    "options": ["15 m (50 ft); 0.5 m (1.5 ft)", "7.5 m (25 ft); 1 m (3 ft)", "7.5 m (25 ft); 0.5 m (1.5 ft)", "10 m (33 ft); 1 m (3 ft)"],
+    "correct_option_index": 1,
+    "explanation": "Access must be provided so that nobody travels more than 7.5 m (25 ft) sideways to reach it, and ladders must extend at least 1 m (3 ft) above the excavation wall.",
+    "source_abbr": "SH25", "source_document_title": "Saudi Aramco Safety Handbook", "revision": "5th Edition (2025)",
+    "section": "Excavations, item 5", "page": "53", "pdf_page": "55",
+    "source_quote": "Provide ladders or other means of access so that there is no more than 7.5 m (25 ft) of lateral travel distance for personnel in all occupied excavations. Ladders must extend a minimum of 1 m (3 ft) above the top of excavation wall.",
+    "review_status": "ai_verified"
+  }
+]
