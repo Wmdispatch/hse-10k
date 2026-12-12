@@ -16,6 +16,7 @@ import {
 } from './services/syncService.js';
 
 const BASE = import.meta.env.BASE_URL || './';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'dev';
 
 const NAV_ITEMS = [
   { id: 'dashboard', label: 'Main Dashboard', icon: Home, group: 'LEARNING' },
@@ -97,6 +98,15 @@ export default function App() {
     setToast(msg);
     setTimeout(() => setToast(''), 3200);
   };
+
+  // Tell the user once when a new version has been loaded
+  useEffect(() => {
+    try {
+      const seen = localStorage.getItem('hse10k_seen_version');
+      if (seen && seen !== APP_VERSION) setTimeout(() => notify(`App updated to version ${APP_VERSION}.`), 1200);
+      localStorage.setItem('hse10k_seen_version', APP_VERSION);
+    } catch { /* storage blocked */ }
+  }, []);
 
   // Load the verified question bank (kept outside the app code so it caches for offline use)
   useEffect(() => {
@@ -1466,6 +1476,13 @@ function SettingsScreen({ state, setState, notify, onExport, onRestore, account,
                 <small style={{ display: 'block', color: 'var(--muted)' }}>After the first load, questions and the Master Series work without internet.</small>
               </div>
             </div>
+          </div>
+          <div className="setting-row">
+            <div>
+              <b>App version</b>
+              <small style={{ display: 'block', color: 'var(--muted)' }}>Updates install by themselves when the app opens with internet.</small>
+            </div>
+            <span className="tag olive">{APP_VERSION}</span>
           </div>
         </section>
       </div>
