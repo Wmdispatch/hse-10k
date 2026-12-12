@@ -56,10 +56,18 @@ export function saveState(state) {
   }
 }
 
+// Drop any stored imported question that is not plain text (protects against older bad imports)
+const isText = (v) => typeof v === 'string' && v.trim() !== '';
+const usable = (q) => q && typeof q === 'object' && isText(q.id) && isText(q.question) &&
+  Array.isArray(q.options) && q.options.length === 4 && q.options.every(isText) &&
+  Number.isInteger(q.correct_option_index) && q.correct_option_index >= 0 && q.correct_option_index < 4 &&
+  ['topic', 'explanation', 'source_abbr', 'section', 'source_quote', 'difficulty'].every((k) => q[k] === undefined || typeof q[k] !== 'object' || q[k] === null);
+
 export function loadCustomQuestions() {
   try {
     const raw = localStorage.getItem(CUSTOM_KEY);
-    return raw ? JSON.parse(raw) : [];
+    const list = raw ? JSON.parse(raw) : [];
+    return Array.isArray(list) ? list.filter(usable) : [];
   } catch {
     return [];
   }

@@ -18,7 +18,7 @@ export function getClient() {
 export function syncPayload(state) {
   return {
     attempts: state.attempts || {},
-    bookmarkLog: state.bookmarkLog || {},
+    bookmarkLog: withBookmarkLog(state),
     history: state.history || [],
     user: { name: state.user?.name, dailyTarget: state.user?.dailyTarget },
     practiceSize: state.practiceSize,
@@ -30,15 +30,29 @@ const t = (x) => (x ? Date.parse(x) || 0 : 0);
 
 // Combine two copies of progress. For each question the most recent answer wins,
 // saved/unsaved follows the most recent change, and session history is joined.
+// Saved questions from before sync existed have no change log; give them one (oldest date)
+// so they are kept instead of being dropped by the merge.
+const EPOCH = '1970-01-01T00:00:00.000Z';
+function withBookmarkLog(state) {
+  const log = { ...(state?.bookmarkLog || {}) };
+  (state?.bookmarks || []).forEach((id) => {
+    if (!log[id]) log[id] = { saved: true, t: EPOCH };
+  });
+  return log;
+}
+
 export function mergeProgress(local, remote) {
-  if (!remote) return local;
+  if (!remote) {
+    const bookmarkLog = withBookmarkLog(local);
+    return { ...local, bookmarkLog, bookmarks: Object.entries(bookmarkLog).filter(([, b]) => b.saved).map(([id]) => id) };
+  }
   const attempts = { ...(remote.attempts || {}) };
   Object.entries(local.attempts || {}).forEach(([id, a]) => {
     if (!attempts[id] || t(a.timestamp) >= t(attempts[id].timestamp)) attempts[id] = a;
   });
 
-  const bookmarkLog = { ...(remote.bookmarkLog || {}) };
-  Object.entries(local.bookmarkLog || {}).forEach(([id, b]) => {
+  const bookmarkLog = withBookmarkLog(remote);
+  Object.entries(withBookmarkLog(local)).forEach(([id, b]) => {
     if (!bookmarkLog[id] || t(b.t) >= t(bookmarkLog[id].t)) bookmarkLog[id] = b;
   });
   const bookmarks = Object.entries(bookmarkLog).filter(([, b]) => b.saved).map(([id]) => id);

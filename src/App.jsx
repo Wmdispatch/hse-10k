@@ -143,7 +143,8 @@ export default function App() {
       const payload = syncPayload(merged);
       await pushProgress(acc.id, payload);
       lastPushed.current = JSON.stringify(payload);
-      setState(merged);
+      // Merge into the latest state so answers given while syncing are kept (they upload on the next pass)
+      setState((prev) => mergeProgress(prev, remote));
       setSyncInfo({ status: 'ok', last: new Date(), error: '' });
     } catch (e) {
       setSyncInfo((s) => ({ ...s, status: 'error', error: friendlyError(e) }));
@@ -191,21 +192,13 @@ export default function App() {
     };
   }, [account]);
 
-  // Push local changes a few seconds after they happen
+  // Upload local changes a few seconds after they happen. Always read the cloud first and merge,
+  // so answers from the other device are never overwritten.
   useEffect(() => {
     if (!account) return;
     const payload = JSON.stringify(syncPayload(state));
     if (payload === lastPushed.current) return;
-    const timer = setTimeout(async () => {
-      if (!navigator.onLine || syncing.current) return;
-      try {
-        await pushProgress(account.id, JSON.parse(payload));
-        lastPushed.current = payload;
-        setSyncInfo({ status: 'ok', last: new Date(), error: '' });
-      } catch (e) {
-        setSyncInfo((s) => ({ ...s, status: 'error', error: friendlyError(e) }));
-      }
-    }, 4000);
+    const timer = setTimeout(() => { syncNow(account); }, 4000);
     return () => clearTimeout(timer);
   }, [state, account]);
 
@@ -386,10 +379,21 @@ export default function App() {
           return;
         }
         const existingIds = new Set(allQuestions.map((q) => q.id));
-        const valid = (q) => q.id && q.question && Array.isArray(q.options) && q.options.length === 4 &&
+        const isText = (v) => typeof v === 'string' && v.trim() !== '';
+        const valid = (q) => q && typeof q === 'object' && isText(q.id) && isText(q.question) &&
+          Array.isArray(q.options) && q.options.length === 4 && q.options.every(isText) &&
           Number.isInteger(q.correct_option_index) && q.correct_option_index >= 0 && q.correct_option_index < 4;
+        const txt = (v) => (v === undefined || v === null ? '' : typeof v === 'object' ? '' : String(v));
         const uniqueNew = incoming.filter((q) => valid(q) && !existingIds.has(q.id))
-          .map((q) => ({ ...q, topic: q.topic || 'Imported', review_status: q.review_status || 'imported' }));
+          .map((q) => ({
+            id: q.id, question: q.question, options: q.options, correct_option_index: q.correct_option_index,
+            topic: isText(q.topic) ? q.topic : 'Imported', source_topic: txt(q.source_topic), subtopic: txt(q.subtopic),
+            difficulty: ['Basic', 'Intermediate', 'Advanced'].includes(q.difficulty) ? q.difficulty : 'Intermediate',
+            explanation: txt(q.explanation), notes: txt(q.notes), source_abbr: txt(q.source_abbr) || 'Imported',
+            source_document_title: txt(q.source_document_title), section: txt(q.section), page: txt(q.page),
+            pdf_page: txt(q.pdf_page), source_quote: txt(q.source_quote), category: txt(q.category),
+            review_status: 'imported'
+          }));
         const skipped = incoming.length - uniqueNew.length;
         const batchName = file.name.replace(/\.json$/i, '');
         setCustomQuestions((prev) => [...prev, ...uniqueNew]);
