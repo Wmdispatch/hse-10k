@@ -929,3 +929,10 @@ img { max-width: 100%; display: block; }
 .ms-audit > b { display: block; font-size: 11px; color: var(--gold); margin-bottom: 4px; }
 
 .topic-card small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Sync account */
+.form-err { color: #e28e95; font-size: 12.5px; font-weight: 700; margin: 0 0 10px; }
+.form-ok { color: var(--olive2); font-size: 12.5px; font-weight: 700; margin: 0 0 10px; }
+.link-btn { border: 0; background: none; color: var(--gold); font-weight: 700; cursor: pointer; padding: 0; }
+.sync-form { max-width: 420px; }
+.sync-panel { margin-bottom: 18px; }

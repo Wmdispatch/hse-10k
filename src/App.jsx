@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity, AlertTriangle, Award, BookOpen, Bookmark, Check, CheckCircle2,
   ChevronLeft, ChevronRight, Clock3, Database, Download, FileText, Flame, HelpCircle,
-  Home, Layers, Library, LogOut, Menu, Moon, Play, RefreshCw, Search, Settings,
+  Cloud, CloudOff, Home, Layers, Library, Menu, Moon, Play, RefreshCw, Search, Settings,
   Sun, Target, Trophy, Upload, User, X
 } from 'lucide-react';
 import batchesData from './data/batches.json';
@@ -10,6 +10,10 @@ import {
   exportProgressJson, loadCustomQuestions, loadState, parseProgressBackup,
   saveCustomQuestions, saveState
 } from './services/storageService.js';
+import {
+  friendlyError, getClient, mergeProgress, pullProgress, pushProgress, sendReset, setNewPassword,
+  signIn, signOut, signUp, syncConfigured, syncPayload
+} from './services/syncService.js';
 
 const BASE = import.meta.env.BASE_URL || './';
 
@@ -67,10 +71,18 @@ export default function App() {
   const [bank, setBank] = useState(null);
   const [loadError, setLoadError] = useState('');
   const [page, setPage] = useState('dashboard');
-  const [authView, setAuthView] = useState('login');
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [toast, setToast] = useState('');
   const saveWarned = useRef(false);
+  const stateRef = useRef(state);
+  stateRef.current = state;
+
+  // Sync account
+  const [account, setAccount] = useState(null); // { id, email }
+  const [syncInfo, setSyncInfo] = useState({ status: 'off', last: null, error: '' });
+  const [recoveryMode, setRecoveryMode] = useState(false);
+  const lastPushed = useRef('');
+  const syncing = useRef(false);
 
   const [sessionMode, setSessionMode] = useState('practice');
   const [sessionQuestions, setSessionQuestions] = useState([]);
@@ -109,6 +121,118 @@ export default function App() {
   useEffect(() => {
     if (!saveCustomQuestions(customQuestions)) notify('Imported questions are too large to keep on this device.');
   }, [customQuestions]);
+
+  // Pull from the cloud, merge with this device, push the result back
+  const syncNow = async (acc = account) => {
+    if (!acc || syncing.current || !navigator.onLine) return;
+    syncing.current = true;
+    setSyncInfo((s) => ({ ...s, status: 'syncing', error: '' }));
+    try {
+      const remote = await pullProgress(acc.id);
+      const merged = mergeProgress(stateRef.current, remote);
+      const payload = syncPayload(merged);
+      await pushProgress(acc.id, payload);
+      lastPushed.current = JSON.stringify(payload);
+      setState(merged);
+      setSyncInfo({ status: 'ok', last: new Date(), error: '' });
+    } catch (e) {
+      setSyncInfo((s) => ({ ...s, status: 'error', error: friendlyError(e) }));
+    } finally {
+      syncing.current = false;
+    }
+  };
+
+  useEffect(() => {
+    const c = getClient();
+    if (!c) return;
+    c.auth.getSession().then(({ data }) => {
+      const u = data.session?.user;
+      if (u) {
+        const acc = { id: u.id, email: u.email };
+        setAccount(acc);
+        syncNow(acc);
+      }
+    });
+    const { data: sub } = c.auth.onAuthStateChange((event, session) => {
+      if (event === 'PASSWORD_RECOVERY') {
+        setRecoveryMode(true);
+        setPage('settings');
+      }
+      if (event === 'SIGNED_OUT') {
+        setAccount(null);
+        setSyncInfo({ status: 'off', last: null, error: '' });
+      }
+      if (event === 'SIGNED_IN' && session?.user) {
+        setAccount((prev) => prev || { id: session.user.id, email: session.user.email });
+      }
+    });
+    return () => sub.subscription.unsubscribe();
+  }, []);
+
+  // Sync again when the app comes back online or back to the front
+  useEffect(() => {
+    if (!account) return;
+    const again = () => { if (document.visibilityState === 'visible') syncNow(); };
+    window.addEventListener('online', again);
+    document.addEventListener('visibilitychange', again);
+    return () => {
+      window.removeEventListener('online', again);
+      document.removeEventListener('visibilitychange', again);
+    };
+  }, [account]);
+
+  // Push local changes a few seconds after they happen
+  useEffect(() => {
+    if (!account) return;
+    const payload = JSON.stringify(syncPayload(state));
+    if (payload === lastPushed.current) return;
+    const timer = setTimeout(async () => {
+      if (!navigator.onLine || syncing.current) return;
+      try {
+        await pushProgress(account.id, JSON.parse(payload));
+        lastPushed.current = payload;
+        setSyncInfo({ status: 'ok', last: new Date(), error: '' });
+      } catch (e) {
+        setSyncInfo((s) => ({ ...s, status: 'error', error: friendlyError(e) }));
+      }
+    }, 4000);
+    return () => clearTimeout(timer);
+  }, [state, account]);
+
+  const accountActions = {
+    signIn: async (email, password) => {
+      const session = await signIn(email, password);
+      const acc = { id: session.user.id, email: session.user.email };
+      setAccount(acc);
+      await syncNow(acc);
+      notify('Signed in. Progress is now synced.');
+    },
+    signUp: async (email, password) => {
+      const res = await signUp(email, password);
+      if (res.session) {
+        const acc = { id: res.session.user.id, email: res.session.user.email };
+        setAccount(acc);
+        await syncNow(acc);
+        return 'Account created and signed in.';
+      }
+      return 'Account created. Open the confirmation email, tap the link, then sign in here.';
+    },
+    reset: async (email) => {
+      await sendReset(email);
+      return 'Reset email sent. Open the link in it to choose a new password.';
+    },
+    newPassword: async (password) => {
+      await setNewPassword(password);
+      setRecoveryMode(false);
+      notify('Password changed.');
+    },
+    signOut: async () => {
+      await signOut();
+      setAccount(null);
+      notify('Signed out. Progress stays on this device.');
+    },
+    syncNow: () => syncNow()
+  };
 
   useEffect(() => {
     if (page !== 'quiz' || sessionMode !== 'exam') return;
@@ -223,7 +347,7 @@ export default function App() {
     setShowSubmitModal(false);
     setState((prev) => ({
       ...prev,
-      history: [{ id: summary.id, date: summary.date, mode: summary.mode, total, correct: correctCount, scorePct: pct }, ...(prev.history || [])].slice(0, 50)
+      history: [{ id: summary.id, date: summary.date, ts: new Date().toISOString(), mode: summary.mode, total, correct: correctCount, scorePct: pct }, ...(prev.history || [])].slice(0, 100)
     }));
     navigate('results');
   };
@@ -231,7 +355,11 @@ export default function App() {
   const toggleBookmark = (qId) => {
     setState((prev) => {
       const exists = prev.bookmarks.includes(qId);
-      return { ...prev, bookmarks: exists ? prev.bookmarks.filter((id) => id !== qId) : [...prev.bookmarks, qId] };
+      return {
+        ...prev,
+        bookmarks: exists ? prev.bookmarks.filter((id) => id !== qId) : [...prev.bookmarks, qId],
+        bookmarkLog: { ...(prev.bookmarkLog || {}), [qId]: { saved: !exists, t: new Date().toISOString() } }
+      };
     });
   };
 
@@ -294,22 +422,6 @@ export default function App() {
     reader.readAsText(file);
   };
 
-  if (!state.user.authenticated) {
-    return (
-      <AuthScreens
-        view={authView}
-        setView={setAuthView}
-        onLogin={(name, email) => {
-          setState((prev) => ({
-            ...prev,
-            user: { ...prev.user, authenticated: true, name: name || prev.user.name, email: email || prev.user.email }
-          }));
-          notify('Signed in to HSE 10K.');
-        }}
-      />
-    );
-  }
-
   const pageLabel =
     page === 'quiz' ? (sessionMode === 'exam' ? 'Timed Examination' : sessionMode === 'revision' ? 'Revision Session' : 'Practice Session') :
     page === 'results' ? 'Session Results' :
@@ -371,8 +483,8 @@ export default function App() {
               <b style={{ fontSize: 12, display: 'block', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{state.user.name}</b>
               <small style={{ fontSize: 10, color: 'var(--muted)' }}>{state.user.role}</small>
             </div>
-            <button className="icon-btn" title="Sign Out" onClick={() => setState((prev) => ({ ...prev, user: { ...prev.user, authenticated: false } }))}>
-              <LogOut size={15} />
+            <button className="icon-btn" title={account ? `Synced as ${account.email}` : 'Sync is off'} onClick={() => navigate('settings')}>
+              {account ? <Cloud size={15} /> : <CloudOff size={15} />}
             </button>
           </div>
         </div>
@@ -462,6 +574,7 @@ export default function App() {
               state={state} setState={setState} notify={notify}
               onExport={() => { exportProgressJson(state); notify('Progress backup downloaded.'); }}
               onRestore={handleRestoreBackup}
+              account={account} syncInfo={syncInfo} actions={accountActions} recoveryMode={recoveryMode}
             />
           )}
         </div>
@@ -514,100 +627,6 @@ export default function App() {
 }
 
 /* ==================== GROUP A: AUTHENTICATION ==================== */
-function AuthScreens({ view, setView, onLogin }) {
-  const [name, setName] = useState('HSE Candidate');
-  const [email, setEmail] = useState('candidate@company.com');
-  const [password, setPassword] = useState('••••••••');
-  const [msg, setMsg] = useState('');
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    if (view === 'forgot') {
-      setMsg('Password reset instructions generated for your corporate email.');
-      return;
-    }
-    onLogin(name, email);
-  };
-
-  return (
-    <div className="auth-shell">
-      <div className="auth-visual" style={{ backgroundImage: "url('./assets/hero-refinery.jpg')" }}>
-        <div className="auth-shield">
-          <img src="./assets/shield-3d.jpg" alt="HSE Shield" />
-        </div>
-        <div className="eyebrow" style={{ color: '#e2cb8b' }}>HSE 10K · INDEPENDENT STUDY TOOL</div>
-        <h1 style={{ font: '800 36px/1.12 Manrope, sans-serif', margin: '6px 0 12px' }}>
-          Enterprise HSE Mastery,<br />Built for Field &amp; Exam.
-        </h1>
-        <p style={{ color: '#dcd9cb', fontSize: 14, maxWidth: 420, lineHeight: 1.65 }}>
-          Source-cited HSE questions, the HSE Manager Master Series, offline study and a timed exam. Not affiliated with Saudi Aramco.
-        </p>
-      </div>
-
-      <div className="auth-form-wrap">
-        <div className="auth-card">
-          <div className="eyebrow" style={{ color: '#727834' }}>
-            {view === 'login' ? 'WELCOME BACK' : view === 'register' ? 'NEW ACCOUNT' : 'PASSWORD RECOVERY'}
-          </div>
-          <h1>
-            {view === 'login' ? 'Sign In to Workspace' : view === 'register' ? 'Create Learner Profile' : 'Reset Password'}
-          </h1>
-          <p>
-            {view === 'login'
-              ? 'Access your synced progress, bookmarked questions, and offline HSE manual reader.'
-              : view === 'register'
-              ? 'Register a local profile to track accuracy, streaks, and weak areas.'
-              : 'Enter your corporate email address to receive a recovery link.'}
-          </p>
-
-          <form onSubmit={handleSubmit}>
-            {view === 'register' && (
-              <div className="field">
-                <label>Full Name</label>
-                <input value={name} onChange={(e) => setName(e.target.value)} required />
-              </div>
-            )}
-            <div className="field">
-              <label>Corporate Email</label>
-              <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
-            </div>
-            {view !== 'forgot' && (
-              <div className="field">
-                <label>Password</label>
-                <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required />
-              </div>
-            )}
-            {msg && <p style={{ color: '#5f6729', fontWeight: 700, fontSize: 12 }}>{msg}</p>}
-            <button type="submit" className="btn btn-burgundy" style={{ width: '100%', height: 46, marginTop: 6 }}>
-              {view === 'login' ? 'Sign In' : view === 'register' ? 'Register & Enter' : 'Send Reset Link'}
-              <ChevronRight size={16} />
-            </button>
-          </form>
-
-          <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: 18, fontSize: 12.5 }}>
-            {view !== 'forgot' ? (
-              <button type="button" onClick={() => { setMsg(''); setView('forgot'); }} style={{ border: 0, background: 'none', color: '#7a2d37', fontWeight: 700 }}>
-                Forgot Password?
-              </button>
-            ) : (
-              <button type="button" onClick={() => { setMsg(''); setView('login'); }} style={{ border: 0, background: 'none', color: '#7a2d37', fontWeight: 700 }}>
-                Back to Sign In
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={() => { setMsg(''); setView(view === 'register' ? 'login' : 'register'); }}
-              style={{ border: 0, background: 'none', color: '#5c622b', fontWeight: 700 }}
-            >
-              {view === 'register' ? 'Already have an account?' : 'Create Account'}
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 /* ==================== GROUP B: MAIN DASHBOARD ==================== */
 function DashboardScreen({ state, totalAttempted, accuracy, masterPct, dailyPct, todayCount, streakDays, allQuestions, topics, sources, navigate, startSession }) {
   const weakest = useMemo(() => {
@@ -1377,7 +1396,7 @@ function AchievementsScreen({ totalAttempted, accuracy, streakDays, bankSize }) 
 }
 
 /* ==================== GROUP H: PROFILE, SETTINGS, OFFLINE MODE & SUPPORT ==================== */
-function SettingsScreen({ state, setState, notify, onExport, onRestore }) {
+function SettingsScreen({ state, setState, notify, onExport, onRestore, account, syncInfo, actions, recoveryMode }) {
   const restoreRef = useRef(null);
   const [name, setName] = useState(state.user.name);
   return (
@@ -1386,10 +1405,12 @@ function SettingsScreen({ state, setState, notify, onExport, onRestore }) {
         <div>
           <div className="eyebrow">ACCOUNT</div>
           <h1>Profile, Backup &amp; Settings</h1>
-          <p>Your progress is saved on this device. Export a backup to move it to another device.</p>
+          <p>Progress is always saved on this device. Sign in to sync it between your phone and PC.</p>
         </div>
       </div>
 
+
+      <SyncPanel account={account} syncInfo={syncInfo} actions={actions} recoveryMode={recoveryMode} />
       <div className="grid-2-eq">
         <section className="panel">
           <div className="field">
@@ -1554,5 +1575,105 @@ function MasterSeriesScreen() {
         )}
       </section>
     </>
+  );
+}
+
+/* ==================== SYNC ACCOUNT ==================== */
+function SyncPanel({ account, syncInfo, actions, recoveryMode }) {
+  const [view, setView] = useState('signin');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [msg, setMsg] = useState('');
+  const [err, setErr] = useState('');
+  const [busy, setBusy] = useState(false);
+
+  const run = async (fn) => {
+    setBusy(true); setErr(''); setMsg('');
+    try {
+      const out = await fn();
+      if (typeof out === 'string') setMsg(out);
+    } catch (e) {
+      setErr(friendlyError(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  if (!syncConfigured) {
+    return (
+      <section className="panel sync-panel">
+        <div className="eyebrow">SYNC</div>
+        <h3>Sync is not set up yet</h3>
+        <p style={{ color: 'var(--muted)', fontSize: 13, margin: '6px 0 0' }}>Progress is saved on this device. Use Export and Restore below to move it.</p>
+      </section>
+    );
+  }
+
+  if (recoveryMode) {
+    return (
+      <section className="panel sync-panel">
+        <div className="eyebrow">SYNC ACCOUNT</div>
+        <h3 style={{ marginBottom: 12 }}>Choose a new password</h3>
+        <form onSubmit={(e) => { e.preventDefault(); run(() => actions.newPassword(password)); }}>
+          <div className="field"><label>New password</label><input type="password" minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} required /></div>
+          {err && <p className="form-err">{err}</p>}
+          <button className="btn btn-burgundy" disabled={busy}>{busy ? 'Saving...' : 'Save new password'}</button>
+        </form>
+      </section>
+    );
+  }
+
+  if (account) {
+    const status = syncInfo.status === 'syncing' ? 'Syncing...' : syncInfo.status === 'error' ? syncInfo.error :
+      syncInfo.last ? `Last synced ${syncInfo.last.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}` : 'Waiting to sync';
+    return (
+      <section className="panel sync-panel" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', gap: 12, alignItems: 'center', minWidth: 0 }}>
+          <div className="stat-icon"><Cloud size={19} /></div>
+          <div style={{ minWidth: 0 }}>
+            <div className="eyebrow">SYNC ON</div>
+            <b style={{ display: 'block', overflowWrap: 'anywhere' }}>{account.email}</b>
+            <small style={{ color: syncInfo.status === 'error' ? '#e28e95' : 'var(--muted)' }}>{status}</small>
+          </div>
+        </div>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <button className="btn btn-gold btn-small" onClick={actions.syncNow} disabled={syncInfo.status === 'syncing'}><RefreshCw size={14} /> Sync now</button>
+          <button className="btn btn-outline btn-small" onClick={() => run(actions.signOut)}>Sign out</button>
+        </div>
+      </section>
+    );
+  }
+
+  const submit = (e) => {
+    e.preventDefault();
+    if (view === 'signin') run(() => actions.signIn(email.trim(), password));
+    else if (view === 'signup') run(() => actions.signUp(email.trim(), password));
+    else run(() => actions.reset(email.trim()));
+  };
+
+  return (
+    <section className="panel sync-panel">
+      <div className="eyebrow">SYNC ACCOUNT</div>
+      <h3 style={{ marginBottom: 6 }}>{view === 'signin' ? 'Sign in to sync phone and PC' : view === 'signup' ? 'Create a sync account' : 'Reset your password'}</h3>
+      <p style={{ color: 'var(--muted)', fontSize: 12.5, margin: '0 0 14px' }}>
+        {view === 'reset' ? 'We will email you a link to choose a new password.' : 'Use the same email and password on every device. Progress on this device is kept and merged.'}
+      </p>
+      <form onSubmit={submit} className="sync-form">
+        <div className="field"><label>Email</label><input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required /></div>
+        {view !== 'reset' && (
+          <div className="field"><label>Password</label><input type="password" minLength={6} autoComplete={view === 'signup' ? 'new-password' : 'current-password'} value={password} onChange={(e) => setPassword(e.target.value)} required /></div>
+        )}
+        {err && <p className="form-err">{err}</p>}
+        {msg && <p className="form-ok">{msg}</p>}
+        <button className="btn btn-burgundy" disabled={busy}>
+          {busy ? 'Please wait...' : view === 'signin' ? 'Sign in' : view === 'signup' ? 'Create account' : 'Send reset email'}
+        </button>
+      </form>
+      <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', marginTop: 14, fontSize: 12.5 }}>
+        {view !== 'signin' && <button className="link-btn" onClick={() => { setView('signin'); setErr(''); setMsg(''); }}>I have an account</button>}
+        {view !== 'signup' && <button className="link-btn" onClick={() => { setView('signup'); setErr(''); setMsg(''); }}>Create account</button>}
+        {view !== 'reset' && <button className="link-btn" onClick={() => { setView('reset'); setErr(''); setMsg(''); }}>Forgot password?</button>}
+      </div>
+    </section>
   );
 }
