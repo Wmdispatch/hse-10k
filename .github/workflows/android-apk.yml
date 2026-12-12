@@ -1,8 +1,13 @@
 name: Build Android APK
 
+# The APK only opens the website, so it is rebuilt only when its own settings change
 on:
   push:
     branches: ["main"]
+    paths:
+      - "capacitor.config.json"
+      - "public/offline.html"
+      - ".github/workflows/android-apk.yml"
   workflow_dispatch:
 
 permissions:
