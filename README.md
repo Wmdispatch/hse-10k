@@ -16,7 +16,7 @@ Progress (answers, saved questions, session history) is stored on the device. Us
 3. Push to `main`. The website shows the new bank, and installed Android apps download it the next time they open with internet.
 
 ## How installed Android apps update themselves
-- From version 4.0.20 the app updates its screens and questions without a new APK. Every push to `main` packs the website as `app/hse10k-VERSION.zip` plus `app/update.json` (`tools/make_update.py`). When the app opens with internet it downloads a newer pack, checks its SHA-256 and opens it at the next start, or when the user taps Update now.
+- From version 4.0.21 the app updates its screens and questions without a new APK. Every push to `main` packs the website as `app/hse10k-VERSION.zip` plus `app/update.json` (`tools/make_update.py`). When the app opens with internet it downloads a newer pack, checks its SHA-256 and opens it at the next start, or when the user taps Update now.
 - `VERSION` is the time of the last change to `src`, `public`, `index.html`, the package files or `vite.config.js`. Other changes don't cause a download.
 - A new pack is on trial until the page opens and shows the questions. If it doesn't within 40 seconds, the app goes back to the last good copy and doesn't offer that pack again. The copy inside the APK is always the last resort.
 - Before publishing, `deploy.yml` opens the pack in Chrome (`tools/web_test.cjs`). A failure stops the website and the phones from getting it. `tools/update_test.cjs` tests the phone side on virtual phones.

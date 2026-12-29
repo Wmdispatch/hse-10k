@@ -1119,7 +1119,7 @@ function QuizSessionScreen({
             <div className="citation-box">
               <b>Why this is correct</b>
               <p>{q.explanation}</p>
-              {q.source_quote && <p style={{ fontStyle: 'italic', opacity: 0.85 }}>&ldquo;{q.source_quote}&rdquo;</p>}
+              {q.source_quote && <p dir="auto" style={{ fontStyle: 'italic', opacity: 0.85 }}>&ldquo;{q.source_quote}&rdquo;</p>}
               {q.notes && <p className="question-note"><strong>Note:</strong> {q.notes}</p>}
               <div style={{ marginTop: 10, paddingTop: 8, borderTop: '1px solid var(--line)', fontWeight: 700, fontSize: 12.5 }}>
                 Source: {q.source_abbr}, {q.section}, p. {q.page}{q.pdf_page ? ` (PDF p. ${q.pdf_page})` : ''}
