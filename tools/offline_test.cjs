@@ -40,9 +40,14 @@ const shot = (name) => fs.writeFileSync(`${OUT}/${name}.png`, execSync('adb exec
   ok((await bank(page)).includes(COUNT.toLocaleString('en-US')), 'first launch offline shows the full bank', await bank(page));
   ok(await page.evaluate(() => location.origin) === 'https://localhost', 'app runs from inside the APK');
   console.log('INFO  navigator.onLine =', await page.evaluate(() => navigator.onLine));
-  await sleep(2000);
-  ok(await page.evaluate(() => [...document.fonts].some((f) => f.status === 'loaded')), 'fonts load offline');
+  let fonts = [];
+  for (let i = 0; i < 20 && !fonts.includes('loaded'); i += 1) {
+    await sleep(1000);
+    fonts = await page.evaluate(() => { const l = []; document.fonts.forEach((f) => l.push(f.status)); return l; });
+  }
   shot('1-first-launch-offline');
+  console.log('INFO  WebView', await page.evaluate(() => navigator.userAgent.match(/Chrome\/\S+/)[0]));
+  ok(fonts.includes('loaded'), 'fonts load offline', `(${fonts.join(' ')})`);
 
   await page.click('text=/Quick Practice/');
   for (let i = 0; i < 3; i += 1) {
