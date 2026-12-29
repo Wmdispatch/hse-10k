@@ -35,6 +35,14 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      # Keep the Android build parts between runs: Maven Central refuses (429) when they are fetched too often
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ hashFiles('package-lock.json') }}
+          restore-keys: gradle-
       - run: npm ci
       - name: Create Android project
         run: tools/prepare_android.sh ${{ github.run_number }} 4.0.${{ github.run_number }}
