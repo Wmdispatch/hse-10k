@@ -90,7 +90,7 @@ jobs:
   handover:
     # Keeps the unsigned APK and the test pictures in a draft release (visible only to the repository owner), ready for signing
     needs: [apk, offline-test]
-    if: always() && needs.apk.result == 'success'
+    if: always() && needs.apk.result == 'success' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
