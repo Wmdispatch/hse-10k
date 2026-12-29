@@ -14,6 +14,17 @@ MANIFEST=android/app/src/main/AndroidManifest.xml
 # Lets the app notice when the phone goes online or offline
 sed -i 's#</manifest>#    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n</manifest>#' "$MANIFEST"
 grep -q ACCESS_NETWORK_STATE "$MANIFEST"
+# Our own Android code: updates of the web part without a new APK
+JAVA=android/app/src/main/java/com/wmdispatch/hse10k/offline
+test -f "$JAVA/MainActivity.java"
+cp android-src/*.java "$JAVA/"
+# The test build may talk to a test website on the same computer; the real app only uses https
+mkdir -p android/app/src/debug
+cat > android/app/src/debug/AndroidManifest.xml <<'XML'
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:usesCleartextTraffic="true" />
+</manifest>
+XML
 sed -i "s/versionCode 1$/versionCode $1/; s/versionName \"1.0\"/versionName \"$2\"/" android/app/build.gradle
 grep -q "versionCode $1" android/app/build.gradle
 npx cap sync android
