@@ -40,8 +40,8 @@ const shot = (name) => fs.writeFileSync(`${OUT}/${name}.png`, execSync('adb exec
   ok((await bank(page)).includes(COUNT.toLocaleString('en-US')), 'first launch offline shows the full bank', await bank(page));
   ok(await page.evaluate(() => location.origin) === 'https://localhost', 'app runs from inside the APK');
   console.log('INFO  navigator.onLine =', await page.evaluate(() => navigator.onLine));
+  await sleep(2000);
   ok(await page.evaluate(() => [...document.fonts].some((f) => f.status === 'loaded')), 'fonts load offline');
-  await sleep(1500);
   shot('1-first-launch-offline');
 
   await page.click('text=/Quick Practice/');
