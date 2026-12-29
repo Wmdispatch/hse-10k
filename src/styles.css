@@ -788,6 +788,9 @@ img { max-width: 100%; display: block; }
   box-shadow: var(--shadow);
 }
 
+.update-bar { flex-wrap: wrap; justify-content: center; }
+.update-bar .btn-outline { color: #f4f1e6; border-color: #7c823b; }
+
 /* Mobile-only Navigation Elements (hidden on Desktop) */
 .mobile-menu, .close-menu, .scrim, .mobile-bottom-nav { display: none; }
 

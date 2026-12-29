@@ -1,7 +1,7 @@
 name: Build Android APK
 
 # The APK holds the whole app and the question bank, so it works with no internet.
-# This workflow builds it and tests it on a virtual phone in airplane mode.
+# This workflow builds it, tests it on a virtual phone in airplane mode, and tests updating inside the app.
 # The result is not signed: the signing key is never stored on GitHub (see README).
 on:
   push:
@@ -9,6 +9,7 @@ on:
     paths:
       - ".github/workflows/android-apk.yml"
       - "android-res/**"
+      - "android-src/**"
       - "capacitor.config.json"
       - "index.html"
       - "package.json"
@@ -27,6 +28,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the app version is the time of the last change
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -54,6 +57,7 @@ jobs:
           mkdir ../apk
           cp app/build/outputs/apk/debug/app-debug.apk ../apk/HSE10K-test.apk
           cp app/build/outputs/apk/release/app-release-unsigned.apk ../apk/HSE10K-unsigned.apk
+          cd .. && python3 tools/make_update.py && cp dist/app/hse10k-*.zip apk/web.zip
       - uses: actions/upload-artifact@v4
         with:
           name: HSE10K-apk
@@ -62,7 +66,7 @@ jobs:
   offline-test:
     needs: apk
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 50
     strategy:
       fail-fast: false
       matrix:
@@ -88,7 +92,9 @@ jobs:
           arch: x86_64
           profile: pixel_5
           disable-animations: true
-          script: NODE_PATH=/tmp/pw/node_modules node tools/offline_test.cjs
+          script: |
+            NODE_PATH=/tmp/pw/node_modules node tools/offline_test.cjs
+            NODE_PATH=/tmp/pw/node_modules node tools/update_test.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

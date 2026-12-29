@@ -19,12 +19,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the app version is the time of the last change
       - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: 'npm'
       - run: npm install
       - run: npm run build
+      # Installed Android apps update themselves from app/ on the website
+      - run: python3 tools/make_update.py
+      # A version that does not open must not reach the website or the phones
+      - name: Open the update in Chrome and use it
+        run: |
+          mkdir -p /tmp/pw && npm install --prefix /tmp/pw playwright-core@1.49
+          NODE_PATH=/tmp/pw/node_modules CHROME=/usr/bin/google-chrome node tools/web_test.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist

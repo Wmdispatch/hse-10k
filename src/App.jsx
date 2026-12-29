@@ -8,6 +8,7 @@ import {
 import batchesData from './data/batches.json';
 import { checkForNewBank, loadBank } from './services/bankService.js';
 import { isNative } from './services/platform.js';
+import { checkForAppUpdate, confirmCopyWorks, openAppUpdate } from './services/updateService.js';
 import {
   exportProgressJson, loadCustomQuestions, loadState, parseProgressBackup,
   saveCustomQuestions, saveState
@@ -125,6 +126,24 @@ export default function App() {
 
   // Android app only: when there is internet, look for a newer question bank on the website and keep it on the phone.
   const bankLoaded = !!bank;
+  const [appUpdate, setAppUpdate] = useState(''); // '', 'checking' or a status from checkForAppUpdate
+  const [updateLater, setUpdateLater] = useState(false);
+  const checkingApp = useRef(false);
+  const lookForAppUpdate = async () => {
+    if (checkingApp.current) return;
+    checkingApp.current = true;
+    setAppUpdate((s) => (s === 'ready' ? s : 'checking'));
+    const status = await checkForAppUpdate();
+    // An update that is already on the phone stays ready when the internet goes away
+    setAppUpdate((s) => (s === 'ready' && status === 'offline' ? s : status));
+    checkingApp.current = false;
+  };
+  useEffect(() => {
+    if (!isNative || !bankLoaded) return;
+    confirmCopyWorks().then((wentBack) => {
+      if (wentBack) notify('The last update did not open properly, so the app went back to the version that works.');
+    });
+  }, [bankLoaded]);
   useEffect(() => {
     if (!isNative || !bankLoaded) return undefined;
     let busy = false;
@@ -138,6 +157,7 @@ export default function App() {
           setBank(next.questions);
           notify(`Question bank updated: ${next.questions.length.toLocaleString()} questions.`);
         }
+        await lookForAppUpdate();
       } finally {
         busy = false;
       }
@@ -629,6 +649,7 @@ export default function App() {
               }}
               onRestore={handleRestoreBackup}
               account={account} syncInfo={syncInfo} actions={accountActions} recoveryMode={recoveryMode}
+              appUpdate={appUpdate} onCheckUpdate={lookForAppUpdate}
             />
           )}
         </div>
@@ -667,6 +688,15 @@ export default function App() {
               <button className="btn btn-burgundy" onClick={finalizeSession}>Submit and see results</button>
             </div>
           </div>
+        </div>
+      )}
+
+      {appUpdate === 'ready' && !updateLater && !toast && page !== 'quiz' && (
+        <div className="toast update-bar" role="status">
+          <Download size={16} />
+          <span>An app update is ready.</span>
+          <button className="btn btn-gold btn-small" onClick={openAppUpdate}>Update now</button>
+          <button className="btn btn-outline btn-small" onClick={() => setUpdateLater(true)}>Later</button>
         </div>
       )}
 
@@ -1474,7 +1504,17 @@ function AchievementsScreen({ totalAttempted, accuracy, streakDays, bankSize }) 
 }
 
 /* ==================== GROUP H: PROFILE, SETTINGS, OFFLINE MODE & SUPPORT ==================== */
-function SettingsScreen({ state, setState, notify, onExport, onRestore, account, syncInfo, actions, recoveryMode }) {
+const UPDATE_TEXT = {
+  '': 'Not checked for updates yet.',
+  current: 'This is the newest version.',
+  checking: 'Looking for an update...',
+  ready: 'An update is ready. It opens when you tap Update now, or the next time the app starts.',
+  offline: 'Could not reach the website. The app keeps working and looks again when there is internet.',
+  'needs-apk': 'There is a newer version, but it needs a new app file (APK). New questions still arrive by themselves.',
+  skipped: 'The newest update did not open properly on this phone, so the app kept the version that works.'
+};
+
+function SettingsScreen({ state, setState, notify, onExport, onRestore, account, syncInfo, actions, recoveryMode, appUpdate, onCheckUpdate }) {
   const restoreRef = useRef(null);
   const [name, setName] = useState(state.user.name);
   return (
@@ -1548,10 +1588,21 @@ function SettingsScreen({ state, setState, notify, onExport, onRestore, account,
           <div className="setting-row">
             <div>
               <b>App version</b>
-              <small style={{ display: 'block', color: 'var(--muted)' }}>{isNative ? 'New questions arrive by themselves when the app opens with internet. A new app version needs a new APK.' : 'Updates install by themselves when the app opens with internet.'}</small>
+              <small style={{ display: 'block', color: 'var(--muted)' }}>{isNative ? UPDATE_TEXT[appUpdate] : 'Updates install by themselves when the app opens with internet.'}</small>
             </div>
             <span className="tag olive">{APP_VERSION}</span>
           </div>
+          {isNative && (
+            <div className="setting-row">
+              <div>
+                <b>App updates</b>
+                <small style={{ display: 'block', color: 'var(--muted)' }}>New questions and app changes download by themselves when there is internet.</small>
+              </div>
+              {appUpdate === 'ready'
+                ? <button className="btn btn-gold btn-small" onClick={openAppUpdate}><RefreshCw size={14} /> Update now</button>
+                : <button className="btn btn-outline btn-small" disabled={appUpdate === 'checking'} onClick={onCheckUpdate}><RefreshCw size={14} /> Check now</button>}
+            </div>
+          )}
         </section>
       </div>
     </>
