@@ -15,6 +15,10 @@ const ok = (cond, name, extra = '') => {
 };
 const shot = (name) => fs.writeFileSync(`${OUT}/${name}.png`, execSync('adb exec-out screencap -p', { maxBuffer: 5e7 }));
 
+// The test tool can't do real taps on a 2020 WebView, so press the button from inside the page there
+const tap = async (page, sel) => (await page.evaluate(() => Number(navigator.userAgent.match(/Chrome\/(\d+)/)[1])) < 90
+  ? page.dispatchEvent(sel, 'click') : page.click(sel));
+
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
   sh('cmd', 'connectivity', 'airplane-mode', 'enable');
@@ -52,29 +56,29 @@ const shot = (name) => fs.writeFileSync(`${OUT}/${name}.png`, execSync('adb exec
   // Looks only: a very old Android System WebView (83, from 2020) falls back to the phone's own font
   console.log(`INFO  app fonts ${fonts.includes('loaded') ? 'loaded' : 'not used, phone font shown instead'}`);
 
-  await page.click('text=/Quick Practice/');
+  await tap(page, 'text=/Quick Practice/');
   for (let i = 0; i < 3; i += 1) {
-    await page.click('.option-btn >> nth=0');
+    await tap(page, '.option-btn >> nth=0');
     await page.waitForSelector('.citation-box');
     if (i === 0) { await sleep(500); shot('2-practice-answer'); }
-    await page.click('text=/^\\s*Next/');
+    await tap(page, 'text=/^\\s*Next/');
   }
-  await page.click('button:has-text("Submit")');
-  await page.click('text=Submit and see results');
+  await tap(page, 'button:has-text("Submit")');
+  await tap(page, 'text=Submit and see results');
   await page.waitForSelector('text=/SESSION COMPLETE/');
   ok(true, 'practice session works');
 
-  await page.click('.mob-tab >> nth=2');
-  await page.click('text=/Timed Exam \\d+/');
+  await tap(page, '.mob-tab >> nth=2');
+  await tap(page, 'text=/Timed Exam \\d+/');
   await page.waitForSelector('.timer-pill');
-  await page.click('.option-btn >> nth=1');
+  await tap(page, '.option-btn >> nth=1');
   ok(await page.locator('.citation-box').count() === 0, 'exam hides answers until submit');
-  await page.click('button:has-text("Submit")');
-  await page.click('text=Submit and see results');
+  await tap(page, 'button:has-text("Submit")');
+  await tap(page, 'text=Submit and see results');
   await page.waitForSelector('text=/SESSION COMPLETE/');
   ok(true, 'timed exam works');
 
-  await page.click('.mob-tab >> nth=3');
+  await tap(page, '.mob-tab >> nth=3');
   await page.waitForSelector('.ms-card');
   ok(true, 'Master Series opens');
   shot('3-master-series');
@@ -86,11 +90,11 @@ const shot = (name) => fs.writeFileSync(`${OUT}/${name}.png`, execSync('adb exec
   const answered = await page.evaluate(() => Object.keys(JSON.parse(localStorage.hse10k_progress_v3).attempts).length);
   ok(answered === 4, 'progress is still there after closing the app', `(${answered} answers)`);
 
-  await page.click('.mobile-menu');
-  await page.click('.nav-link:has-text("Settings")');
+  await tap(page, '.mobile-menu');
+  await tap(page, '.nav-link:has-text("Settings")');
   await page.waitForSelector('text=Export progress');
   shot('4-settings');
-  await page.click('button:has-text("Export")');
+  await tap(page, 'button:has-text("Export")');
   await sleep(5000);
   shot('5-export');
   const files = sh('ls', '/sdcard/Documents');
