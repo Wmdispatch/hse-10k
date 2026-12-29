@@ -8,6 +8,7 @@ rm -rf android
 npx cap add android
 RES=android/app/src/main/res
 find "$RES" -name 'splash.png' -delete
+# The start screen is ours; the launcher icon is the standard one from the Capacitor template
 cp -r android-res/. "$RES/"
 MANIFEST=android/app/src/main/AndroidManifest.xml
 # Lets the app notice when the phone goes online or offline
