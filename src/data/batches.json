@@ -1,122 +1,3425 @@
 [
  {
   "batchId": "BATCH-000-PILOT",
-  "name": "CSM5 verified batch",
   "sourceDoc": "Saudi Aramco Construction Safety Manual",
   "idRange": "HSE-00001 to HSE-00050",
-  "targetCount": 49,
   "loadedCount": 49,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "status": "approved"
  },
  {
   "batchId": "BATCH-001",
-  "name": "CSM5 verified batch",
-  "sourceDoc": "Saudi Aramco Construction Safety Manual",
+  "sourceDoc": "Saudi Aramco Construction Safety Manual and 1 more",
   "idRange": "HSE-00051 to HSE-00550",
-  "targetCount": 489,
   "loadedCount": 489,
-  "status": "approved",
-  "updated": "10 Dec 2026"
- },
- {
-  "batchId": "BATCH-002",
-  "name": "SH25 verified batch",
-  "sourceDoc": "Saudi Aramco Safety Handbook",
-  "idRange": "HSE-05003 to HSE-05500",
-  "targetCount": 405,
-  "loadedCount": 405,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "status": "approved"
  },
  {
   "batchId": "BATCH-003",
-  "name": "CSM5 verified batch",
   "sourceDoc": "Saudi Aramco Construction Safety Manual",
   "idRange": "HSE-00551 to HSE-01050",
-  "targetCount": 485,
-  "loadedCount": 485,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "loadedCount": 484,
+  "status": "approved"
  },
  {
   "batchId": "BATCH-004",
-  "name": "CSM5 verified batch",
   "sourceDoc": "Saudi Aramco Construction Safety Manual",
   "idRange": "HSE-01051 to HSE-01550",
-  "targetCount": 445,
-  "loadedCount": 445,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "loadedCount": 441,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-002",
+  "sourceDoc": "Saudi Aramco Safety Handbook",
+  "idRange": "HSE-05003 to HSE-05500",
+  "loadedCount": 405,
+  "status": "approved"
  },
  {
   "batchId": "BATCH-005",
-  "name": "SSMS verified batch",
   "sourceDoc": "Saudi Aramco Suppliers Safety Management System",
   "idRange": "HSE-06202 to HSE-06700",
-  "targetCount": 460,
   "loadedCount": 460,
-  "status": "approved",
-  "updated": "10 Dec 2026"
- },
- {
-  "batchId": "BATCH-006",
-  "name": "HSG150 verified batch",
-  "sourceDoc": "Health and Safety in Construction (HSG150)",
-  "idRange": "HSE-10001 to HSE-10500",
-  "targetCount": 495,
-  "loadedCount": 495,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "status": "approved"
  },
  {
   "batchId": "BATCH-007",
-  "name": "SAH verified batch",
   "sourceDoc": "Saudi Aramco South Area Quick Safety Reference Book",
   "idRange": "HSE-07201 to HSE-07281",
-  "targetCount": 76,
-  "loadedCount": 76,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "loadedCount": 75,
+  "status": "approved"
  },
  {
   "batchId": "BATCH-008",
-  "name": "QS verified batch",
   "sourceDoc": "Introduction to Saudi Aramco Quality Standard and Quality Requirements",
   "idRange": "HSE-09151 to HSE-09254",
-  "targetCount": 85,
   "loadedCount": 85,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "status": "approved"
  },
  {
   "batchId": "BATCH-009",
-  "name": "PTF verified batch",
   "sourceDoc": "Saudi Aramco Ports and Terminals Rules, Regulations and General Information - Forms and Documents",
   "idRange": "HSE-09451 to HSE-09502",
-  "targetCount": 49,
   "loadedCount": 49,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "status": "approved"
  },
  {
   "batchId": "BATCH-010",
-  "name": "MSG verified batch",
   "sourceDoc": "Material Supplier Guide",
   "idRange": "HSE-09703 to HSE-09714",
-  "targetCount": 8,
   "loadedCount": 8,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "status": "approved"
  },
  {
   "batchId": "BATCH-011",
-  "name": "DBA verified batch",
   "sourceDoc": "Doing Business with Saudi Aramco",
   "idRange": "HSE-09851 to HSE-09862",
-  "targetCount": 12,
   "loadedCount": 12,
-  "status": "approved",
-  "updated": "10 Dec 2026"
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-006",
+  "sourceDoc": "Health and Safety in Construction (HSG150)",
+  "idRange": "HSE-10001 to HSE-10500",
+  "loadedCount": 495,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-012",
+  "sourceDoc": "Saudi Aramco General Instruction 2.100 Work Permit System",
+  "idRange": "HSE-10501 to HSE-10580",
+  "loadedCount": 80,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-012B",
+  "sourceDoc": "Saudi Aramco General Instruction 2.100 Work Permit System",
+  "idRange": "HSE-10581 to HSE-10604",
+  "loadedCount": 24,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-013R",
+  "sourceDoc": "Saudi Aramco General Instruction 2.709 Gas Testing Using Portable Gas Monitors",
+  "idRange": "HSE-10605 to HSE-10641",
+  "loadedCount": 37,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-014",
+  "sourceDoc": "Saudi Aramco General Instruction 6.012 Isolation, Lockout and Use of Hold Tags",
+  "idRange": "HSE-10642 to HSE-10673",
+  "loadedCount": 32,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-015",
+  "sourceDoc": "Saudi Aramco General Instruction 1780.001 Atmosphere-Supplying Respirators",
+  "idRange": "HSE-10674 to HSE-10701",
+  "loadedCount": 28,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-016",
+  "sourceDoc": "Saudi Aramco General Instruction 8.001 Safety Requirements for Scaffolds",
+  "idRange": "HSE-10702 to HSE-10739",
+  "loadedCount": 38,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-017",
+  "sourceDoc": "Saudi Aramco General Instruction 2.102 Pressure Testing Safely",
+  "idRange": "HSE-10740 to HSE-10765",
+  "loadedCount": 26,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-018",
+  "sourceDoc": "Saudi Aramco General Instruction 1021.000 Street and Road Closure: Excavations, Reinstatement and Traffic Controls",
+  "idRange": "HSE-10766 to HSE-10786",
+  "loadedCount": 21,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-019",
+  "sourceDoc": "Saudi Aramco General Instruction 0006.033 Simultaneous Operations (SIMOPS) and 1 more",
+  "idRange": "HSE-10787 to HSE-10821",
+  "loadedCount": 35,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-020",
+  "sourceDoc": "Saudi Aramco General Instruction 7.024 Marine and Offshore Crane, Hoist, and Rigging Operations",
+  "idRange": "HSE-10822 to HSE-10845",
+  "loadedCount": 24,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-021",
+  "sourceDoc": "Saudi Aramco General Instruction 7.025 Heavy Equipment Operator and Rigger Testing and Certification",
+  "idRange": "HSE-10846 to HSE-10871",
+  "loadedCount": 26,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-022",
+  "sourceDoc": "Saudi Aramco General Instruction 7.026 Crane and Heavy Equipment Incident Reporting and Investigation Procedures",
+  "idRange": "HSE-10872 to HSE-10891",
+  "loadedCount": 20,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-023",
+  "sourceDoc": "Saudi Aramco General Instruction 7.027 Crane Suspended Personnel Platform (Manbasket) Operations",
+  "idRange": "HSE-10892 to HSE-10913",
+  "loadedCount": 22,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-024",
+  "sourceDoc": "Saudi Aramco General Instruction 7.028 Crane Lifts: Types and Procedures",
+  "idRange": "HSE-10914 to HSE-10941",
+  "loadedCount": 28,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-025",
+  "sourceDoc": "Saudi Aramco General Instruction 7.029 Rigging Hardware Requirements",
+  "idRange": "HSE-10942 to HSE-10959",
+  "loadedCount": 18,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-026",
+  "sourceDoc": "Saudi Aramco General Instruction 7.030 Inspection and Testing Requirements for Elevating/Lifting Equipment",
+  "idRange": "HSE-10960 to HSE-10982",
+  "loadedCount": 23,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-027",
+  "sourceDoc": "Saudi Aramco General Instruction 2.702 Moving Drilling Rigs, High Clearance Equipment/Loads, or Operating Cranes Under or Near Powerlines",
+  "idRange": "HSE-10983 to HSE-10999",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-028",
+  "sourceDoc": "Saudi Aramco General Instruction 7.031 Equipment Services",
+  "idRange": "HSE-11000 to HSE-11006",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-029",
+  "sourceDoc": "Saudi Aramco General Instruction 2.721 Electrical Arc Flash Hazard Mitigation",
+  "idRange": "HSE-11007 to HSE-11036",
+  "loadedCount": 30,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-030",
+  "sourceDoc": "Saudi Aramco General Instruction 6.008 Restriction of Portable Electrical / Electronic Devices",
+  "idRange": "HSE-11037 to HSE-11044",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-031",
+  "sourceDoc": "Saudi Aramco General Instruction 6.021 Abrasive Blasting Operations",
+  "idRange": "HSE-11045 to HSE-11060",
+  "loadedCount": 16,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-029B",
+  "sourceDoc": "Saudi Aramco General Instruction 2.721 Electrical Arc Flash Hazard Mitigation",
+  "idRange": "HSE-11061 to HSE-11064",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-032",
+  "sourceDoc": "Saudi Aramco General Instruction 8.002 Safety Spectacles",
+  "idRange": "HSE-11065 to HSE-11070",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-033",
+  "sourceDoc": "Saudi Aramco General Instruction 8.005 Protective (Safety) Footwear",
+  "idRange": "HSE-11071 to HSE-11076",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-034",
+  "sourceDoc": "Saudi Aramco General Instruction 6.020 Personal Flotation Devices (PFDs) for Work On, Over or Near Water",
+  "idRange": "HSE-11077 to HSE-11087",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-035",
+  "sourceDoc": "Saudi Aramco General Instruction 6.001 Notification Requirements for Incidents",
+  "idRange": "HSE-11088 to HSE-11105",
+  "loadedCount": 18,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-036",
+  "sourceDoc": "Saudi Aramco General Instruction 6.003 Incident Investigation",
+  "idRange": "HSE-11106 to HSE-11122",
+  "loadedCount": 17,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-037",
+  "sourceDoc": "Saudi Aramco General Instruction 6.004 Near Miss Reporting Process",
+  "idRange": "HSE-11123 to HSE-11130",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-036B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.003 Incident Investigation",
+  "idRange": "HSE-11131 to HSE-11132",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-038",
+  "sourceDoc": "Saudi Aramco General Instruction 6.005 Reporting, Investigation and Recording of Injuries/Occupational Illnesses",
+  "idRange": "HSE-11133 to HSE-11147",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-039",
+  "sourceDoc": "Saudi Aramco General Instruction 6.007 Reporting of Contractor On-Job Injuries/Occupational Illnesses",
+  "idRange": "HSE-11148 to HSE-11155",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-040",
+  "sourceDoc": "Saudi Aramco General Instruction 6.029 Reporting, Investigation & Recordability of Transportation Accidents",
+  "idRange": "HSE-11156 to HSE-11170",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-040B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.029 Reporting, Investigation & Recordability of Transportation Accidents",
+  "idRange": "HSE-11171 to HSE-11173",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-042",
+  "sourceDoc": "Saudi Aramco General Instruction 0005.002 Saudi Aramco Safety Policy Implementation",
+  "idRange": "HSE-11174 to HSE-11178",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-043",
+  "sourceDoc": "Saudi Aramco General Instruction 0005.007 Safety Recognition and Incentive Programs (SRIPs)",
+  "idRange": "HSE-11179 to HSE-11183",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-044",
+  "sourceDoc": "Loss Prevention Compliance Reviews",
+  "idRange": "HSE-11184 to HSE-11190",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-045",
+  "sourceDoc": "Quarterly Safety Inspections",
+  "idRange": "HSE-11191 to HSE-11199",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-046",
+  "sourceDoc": "Process Hazard Analysis",
+  "idRange": "HSE-11200 to HSE-11215",
+  "loadedCount": 16,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-047",
+  "sourceDoc": "Management of Change (MOC)",
+  "idRange": "HSE-11216 to HSE-11229",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-046B",
+  "sourceDoc": "Process Hazard Analysis",
+  "idRange": "HSE-11230 to HSE-11231",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-047B",
+  "sourceDoc": "Management of Change (MOC)",
+  "idRange": "HSE-11232 to HSE-11233",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-048",
+  "sourceDoc": "Journey Management Program",
+  "idRange": "HSE-11234 to HSE-11239",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-049",
+  "sourceDoc": "Traffic and Vehicle Safety",
+  "idRange": "HSE-11240 to HSE-11250",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-049B",
+  "sourceDoc": "Traffic and Vehicle Safety",
+  "idRange": "HSE-11251 to HSE-11258",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-050",
+  "sourceDoc": "Traffic Safety Requirements",
+  "idRange": "HSE-11259 to HSE-11262",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-051",
+  "sourceDoc": "Control of Remote Area Travel and Search/Rescue Procedures",
+  "idRange": "HSE-11263 to HSE-11274",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-052",
+  "sourceDoc": "Contractor Site Allotment Procedure",
+  "idRange": "HSE-11275 to HSE-11279",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-050B",
+  "sourceDoc": "Traffic Safety Requirements",
+  "idRange": "HSE-11280 to HSE-11283",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-051B",
+  "sourceDoc": "Control of Remote Area Travel and Search/Rescue Procedures",
+  "idRange": "HSE-11284 to HSE-11289",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-052B",
+  "sourceDoc": "Contractor Site Allotment Procedure",
+  "idRange": "HSE-11290 to HSE-11291",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-053",
+  "sourceDoc": "Administration Procedure of Contractor Camps / Parks and Construction Camps",
+  "idRange": "HSE-11292 to HSE-11316",
+  "loadedCount": 25,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-053B",
+  "sourceDoc": "Administration Procedure of Contractor Camps / Parks and Construction Camps",
+  "idRange": "HSE-11317 to HSE-11338",
+  "loadedCount": 22,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-054",
+  "sourceDoc": "Emergency Management Program",
+  "idRange": "HSE-11339 to HSE-11345",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-055",
+  "sourceDoc": "Emergency Response Operations Roles & Responsibilities in Offshore Oilfields",
+  "idRange": "HSE-11346 to HSE-11352",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-056",
+  "sourceDoc": "Saudi Aramco Corporate Crisis & Continuity Management (CC&CM)",
+  "idRange": "HSE-11353 to HSE-11356",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-053C",
+  "sourceDoc": "Administration Procedure of Contractor Camps / Parks and Construction Camps",
+  "idRange": "HSE-11357",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-054B",
+  "sourceDoc": "Emergency Management Program",
+  "idRange": "HSE-11358 to HSE-11362",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-055B",
+  "sourceDoc": "Emergency Response Operations Roles & Responsibilities in Offshore Oilfields",
+  "idRange": "HSE-11363 to HSE-11367",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-057",
+  "sourceDoc": "Onshore Plant Emergency Response Team (PERT)",
+  "idRange": "HSE-11368 to HSE-11375",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-057B",
+  "sourceDoc": "Onshore Plant Emergency Response Team (PERT)",
+  "idRange": "HSE-11376 to HSE-11377",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-058",
+  "sourceDoc": "Offshore Emergency Response - Roles and Responsibilities",
+  "idRange": "HSE-11378 to HSE-11389",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-059",
+  "sourceDoc": "Onshore Wellsite Emergency Response Operations Roles & Responsibilities",
+  "idRange": "HSE-11390 to HSE-11396",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-060",
+  "sourceDoc": "Rig Site Flare Gun and Communication Equipment",
+  "idRange": "HSE-11397 to HSE-11403",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-058B",
+  "sourceDoc": "Offshore Emergency Response - Roles and Responsibilities",
+  "idRange": "HSE-11404 to HSE-11407",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-059B",
+  "sourceDoc": "Onshore Wellsite Emergency Response Operations Roles & Responsibilities",
+  "idRange": "HSE-11408 to HSE-11409",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-061",
+  "sourceDoc": "Isolation Barriers for Wells During Drilling & Workover Operations (With and Without Rig)",
+  "idRange": "HSE-11410 to HSE-11419",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-062",
+  "sourceDoc": "Saudi Aramco Hostility Reaction Plan",
+  "idRange": "HSE-11420 to HSE-11427",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-061B",
+  "sourceDoc": "Isolation Barriers for Wells During Drilling & Workover Operations (With and Without Rig)",
+  "idRange": "HSE-11428 to HSE-11433",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-062B",
+  "sourceDoc": "Saudi Aramco Hostility Reaction Plan",
+  "idRange": "HSE-11434 to HSE-11436",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-063",
+  "sourceDoc": "Dhahran Area Contingency Plan",
+  "idRange": "HSE-11437 to HSE-11448",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-064",
+  "sourceDoc": "Ship Emergency Response Plan",
+  "idRange": "HSE-11449 to HSE-11461",
+  "loadedCount": 13,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-063B",
+  "sourceDoc": "Dhahran Area Contingency Plan",
+  "idRange": "HSE-11462 to HSE-11466",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-064B",
+  "sourceDoc": "Ship Emergency Response Plan",
+  "idRange": "HSE-11467 to HSE-11472",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-065",
+  "sourceDoc": "Saudi Aramco Safety Handbook and 2 more",
+  "idRange": "HSE-11473 to HSE-11483",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-066",
+  "sourceDoc": "Inspection, Testing, & Maintenance of Fire Protection Equipment",
+  "idRange": "HSE-11484 to HSE-11505",
+  "loadedCount": 22,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-066B",
+  "sourceDoc": "Inspection, Testing, & Maintenance of Fire Protection Equipment",
+  "idRange": "HSE-11506 to HSE-11527",
+  "loadedCount": 22,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-068",
+  "sourceDoc": "Firefighting Training - Company Personnel",
+  "idRange": "HSE-11528 to HSE-11538",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-069",
+  "sourceDoc": "Reserve Fire Brigades",
+  "idRange": "HSE-11539 to HSE-11548",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-070",
+  "sourceDoc": "Hazardous Material Emergency Response",
+  "idRange": "HSE-11549 to HSE-11562",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-071",
+  "sourceDoc": "Report of Fire, Emergency, or False Alarm",
+  "idRange": "HSE-11563 to HSE-11568",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-072",
+  "sourceDoc": "Offshore Oil Spill Contingency Plan",
+  "idRange": "HSE-11569 to HSE-11579",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-073",
+  "sourceDoc": "Inland Oil Spill Response",
+  "idRange": "HSE-11580 to HSE-11591",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-074_GI2104",
+  "sourceDoc": "Offshore Oil Spill Reporting Procedures",
+  "idRange": "HSE-11592 to HSE-11598",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-075_GI2403",
+  "sourceDoc": "Marine Vessel Safe Operations",
+  "idRange": "HSE-11599 to HSE-11616",
+  "loadedCount": 18,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-076_GI7021",
+  "sourceDoc": "Operating Requirements for Escape Capsules and Life Rafts at Offshore Installations",
+  "idRange": "HSE-11617 to HSE-11634",
+  "loadedCount": 18,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-077_GI150000",
+  "sourceDoc": "Implementing Occupational Health Aspects of Loss Prevention Policy",
+  "idRange": "HSE-11635 to HSE-11640",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-075B_GI2403",
+  "sourceDoc": "Marine Vessel Safe Operations",
+  "idRange": "HSE-11641 to HSE-11644",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-076B_GI7021",
+  "sourceDoc": "Operating Requirements for Escape Capsules and Life Rafts at Offshore Installations",
+  "idRange": "HSE-11645 to HSE-11649",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-078_GI150001",
+  "sourceDoc": "Asbestos Hazard Management",
+  "idRange": "HSE-11650 to HSE-11666",
+  "loadedCount": 17,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-079_GI150002",
+  "sourceDoc": "Basic Life Support (BLS) Heartsaver Automated External Defibrillator (AED) / Standard First Aid (SFA) and First Aid Kit",
+  "idRange": "HSE-11667 to HSE-11678",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-078B_GI150001",
+  "sourceDoc": "Asbestos Hazard Management",
+  "idRange": "HSE-11679 to HSE-11686",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-080_GI150003",
+  "sourceDoc": "Ionizing Radiation Protection",
+  "idRange": "HSE-11687 to HSE-11704",
+  "loadedCount": 18,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-081_GI150005",
+  "sourceDoc": "Ionizing Radiation Protection Requirements for Medical Radiation Producing Equipment",
+  "idRange": "HSE-11705 to HSE-11718",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-082_GI150006",
+  "sourceDoc": "Ionizing Radiation Protection Requirements for Analytical X-Ray Equipment",
+  "idRange": "HSE-11719 to HSE-11726",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-080B_GI150003",
+  "sourceDoc": "Ionizing Radiation Protection",
+  "idRange": "HSE-11727 to HSE-11735",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-081B_GI150005",
+  "sourceDoc": "Ionizing Radiation Protection Requirements for Medical Radiation Producing Equipment",
+  "idRange": "HSE-11736 to HSE-11743",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-083_GI150007",
+  "sourceDoc": "Ionizing Radiation Protection - Handling Unsealed Radioactive Sources and Contamination Control",
+  "idRange": "HSE-11744 to HSE-11762",
+  "loadedCount": 19,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-084_GI150011",
+  "sourceDoc": "Saudi Aramco Wellness Program (SAWP)",
+  "idRange": "HSE-11763 to HSE-11765",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-083B_GI150007",
+  "sourceDoc": "Ionizing Radiation Protection: Handling Unsealed Radioactive Sources and Contamination Control",
+  "idRange": "HSE-11766 to HSE-11772",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-085_GI150100",
+  "sourceDoc": "Hazardous Materials Communication (HAZCOM) Program",
+  "idRange": "HSE-11773 to HSE-11785",
+  "loadedCount": 13,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-086_GI151006",
+  "sourceDoc": "Implementing the Saudi Aramco Sanitary Code",
+  "idRange": "HSE-11786",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-087_GI1310000",
+  "sourceDoc": "Transportation of Dangerous Goods Onboard Saudi Aramco Aircraft",
+  "idRange": "HSE-11787 to HSE-11797",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-088_GI2714",
+  "sourceDoc": "Environmental Protection Policy Implementation",
+  "idRange": "HSE-11798 to HSE-11799",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-089_GI2716",
+  "sourceDoc": "Land Use Permit Procedures",
+  "idRange": "HSE-11800 to HSE-11802",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-090_GI2717",
+  "sourceDoc": "Procedures & Guidelines for Handling Polychlorinated Biphenyls (PCBs)",
+  "idRange": "HSE-11803 to HSE-11816",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-091_GI430001",
+  "sourceDoc": "Waste Management",
+  "idRange": "HSE-11817 to HSE-11821",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-092_GI425000",
+  "sourceDoc": "Refrigerant Management",
+  "idRange": "HSE-11822 to HSE-11831",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-093_GI475001",
+  "sourceDoc": "Blasting Near Existing Facilities",
+  "idRange": "HSE-11832 to HSE-11841",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-094_GI2700",
+  "sourceDoc": "Permission to be Obtained Before Starting Large Electric Motors",
+  "idRange": "HSE-11842 to HSE-11846",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-096_GI1010007",
+  "sourceDoc": "Safe Practices for Towing Equipment and Trailers",
+  "idRange": "HSE-11847 to HSE-11857",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-097_SMG02001",
+  "sourceDoc": "Risk Assessment and Management - A Guide for Managers",
+  "idRange": "HSE-11858 to HSE-11862",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-098_SMG02002",
+  "sourceDoc": "Qualitative Risk Assessment",
+  "idRange": "HSE-11863 to HSE-11874",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-099_SMG06003",
+  "sourceDoc": "Job Safety Analysis (JSA)",
+  "idRange": "HSE-11875 to HSE-11886",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-096B_GI1010007",
+  "sourceDoc": "Safe Practices for Towing Equipment and Trailers",
+  "idRange": "HSE-11887 to HSE-11891",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-100_SMG09001",
+  "sourceDoc": "Root Cause Analysis for Incident Investigations",
+  "idRange": "HSE-11892 to HSE-11903",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-101_SMG06006",
+  "sourceDoc": "Work Permit Reviews",
+  "idRange": "HSE-11904 to HSE-11910",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-102_SMG04001",
+  "sourceDoc": "Training Needs Analysis (TNA)",
+  "idRange": "HSE-11911 to HSE-11916",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-103_SMG06002",
+  "sourceDoc": "Excavations and Shoring",
+  "idRange": "HSE-11917 to HSE-11926",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-104_SMG06001",
+  "sourceDoc": "Flame Resistant Clothing (FRC)",
+  "idRange": "HSE-11927 to HSE-11936",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-105_SMG06008",
+  "sourceDoc": "Land Transport Cargo Securement",
+  "idRange": "HSE-11937 to HSE-11955",
+  "loadedCount": 19,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-106_SMG07003",
+  "sourceDoc": "Contractor Pre-Job Safety Explanation Meetings",
+  "idRange": "HSE-11956 to HSE-11959",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-107",
+  "sourceDoc": "Saudi Aramco Safety Management Guide: Emergency Management",
+  "idRange": "HSE-11960 to HSE-11973",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-109",
+  "sourceDoc": "Restrictions to Use of Cellars, Pits, and Trenches",
+  "idRange": "HSE-11974 to HSE-11979",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-110",
+  "sourceDoc": "Fire/Blast Protection and Safety Requirements for Offshore Production Facilities",
+  "idRange": "HSE-11980 to HSE-11994",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-111",
+  "sourceDoc": "Portable, Mobile, and Special Fixed Firefighting Equipment",
+  "idRange": "HSE-11995 to HSE-12004",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-112",
+  "sourceDoc": "Equipment and Piping Protective Guarding",
+  "idRange": "HSE-12005 to HSE-12013",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-113",
+  "sourceDoc": "Access, Egress, and Materials Handling for Plant Facilities",
+  "idRange": "HSE-12014 to HSE-12028",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-114",
+  "sourceDoc": "Safety Requirements: Refrigerated and Pressure Storage Tanks and Vessels",
+  "idRange": "HSE-12029 to HSE-12040",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-115",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-058 Emergency Shutdown, Isolation, and Depressuring",
+  "idRange": "HSE-12041 to HSE-12052",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-116",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-062 Onshore Wellsite Safety",
+  "idRange": "HSE-12053 to HSE-12063",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-117",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-063 Aviation Obstruction Marking and Lighting",
+  "idRange": "HSE-12064 to HSE-12067",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-118",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-067 Safety Identification and Safety Colors",
+  "idRange": "HSE-12068 to HSE-12077",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-119",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-070 Fire and Safety Requirements for Bulk Plants, Air Fueling Terminals and Sulfur Loading/Unloading Facilities",
+  "idRange": "HSE-12078 to HSE-12092",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-120",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-005 Spacing and Diking for Atmospheric and Low-Pressure Tanks",
+  "idRange": "HSE-12093 to HSE-12104",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-121",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-006 Fireproofing for Plants",
+  "idRange": "HSE-12105 to HSE-12118",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-122",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-014 Safety Requirements for Plant and Operations Support Buildings",
+  "idRange": "HSE-12119 to HSE-12133",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-123",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-017 Fire Water System Design",
+  "idRange": "HSE-12134 to HSE-12148",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-124",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-018 Foam Systems",
+  "idRange": "HSE-12149 to HSE-12162",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-125",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-055 Plant Layout",
+  "idRange": "HSE-12163 to HSE-12177",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-126",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-060 Fire Protection for Piers, Wharves, and Sea Islands",
+  "idRange": "HSE-12178 to HSE-12192",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-128",
+  "sourceDoc": "Onshore and Nearshore Pipeline Safety",
+  "idRange": "HSE-12193 to HSE-12207",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-129",
+  "sourceDoc": "Electrical Area Classification",
+  "idRange": "HSE-12208 to HSE-12221",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-130",
+  "sourceDoc": "Emergency Eyewashes and Showers",
+  "idRange": "HSE-12222 to HSE-12236",
+  "loadedCount": 15,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-131",
+  "sourceDoc": "Community and Facility Wide-Area Alerting Systems",
+  "idRange": "HSE-12237 to HSE-12248",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-132",
+  "sourceDoc": "Noise Control",
+  "idRange": "HSE-12249 to HSE-12257",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-133",
+  "sourceDoc": "Ambient Air Quality and Source Emissions Standards",
+  "idRange": "HSE-12258 to HSE-12268",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-134",
+  "sourceDoc": "Discharges to the Marine Environment",
+  "idRange": "HSE-12269 to HSE-12282",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-135",
+  "sourceDoc": "Management of Pyrophoric Wastes",
+  "idRange": "HSE-12283 to HSE-12292",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-136",
+  "sourceDoc": "Solid Waste Landfill Standard",
+  "idRange": "HSE-12293 to HSE-12306",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-137",
+  "sourceDoc": "Combustible Gas and Hydrogen Sulfide in Air Detection Systems",
+  "idRange": "HSE-12307 to HSE-12392",
+  "loadedCount": 22,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-138",
+  "sourceDoc": "Intrinsically Safe Systems",
+  "idRange": "HSE-12327 to HSE-12342",
+  "loadedCount": 16,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-139",
+  "sourceDoc": "Emergency Shutdown and Isolation Systems",
+  "idRange": "HSE-12343 to HSE-12366",
+  "loadedCount": 24,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-140",
+  "sourceDoc": "Safety Requirements for Coating Applications",
+  "idRange": "HSE-12367 to HSE-12378",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-141",
+  "sourceDoc": "Safety Instruction Sheet for Piping and Pipelines",
+  "idRange": "HSE-12379 to HSE-12387",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-142",
+  "sourceDoc": "General Requirements of Security Directives",
+  "idRange": "HSE-12388 to HSE-12390",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-143",
+  "sourceDoc": "Alarm Management",
+  "idRange": "HSE-12393 to HSE-12404",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-144",
+  "sourceDoc": "Chemical Hygiene Plan (CHP)",
+  "idRange": "HSE-12405 to HSE-12418",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-145",
+  "sourceDoc": "Radiation Protection for Industrial Radiography",
+  "idRange": "HSE-12419 to HSE-12435",
+  "loadedCount": 17,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-146",
+  "sourceDoc": "Multi-phase Flow Meters Radioactive Sources Handling and Management Procedure",
+  "idRange": "HSE-12436 to HSE-12443",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-147",
+  "sourceDoc": "Radiation Emergency Drill Planning",
+  "idRange": "HSE-12444 to HSE-12452",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-148",
+  "sourceDoc": "Management of Technologically Enhanced Naturally Occurring Radioactive Material (NORM)",
+  "idRange": "HSE-12453 to HSE-12464",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-149",
+  "sourceDoc": "Transportation of Radioactive Material",
+  "idRange": "HSE-12465 to HSE-12600",
+  "loadedCount": 13,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-150",
+  "sourceDoc": "Manifesting Requirements for Industrial Waste Disposal and Recycling",
+  "idRange": "HSE-12477 to HSE-12481",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-145B",
+  "sourceDoc": "Radiation Protection for Industrial Radiography",
+  "idRange": "HSE-12482 to HSE-12497",
+  "loadedCount": 16,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-152",
+  "sourceDoc": "Comprehensive Environmental Health Assessment",
+  "idRange": "HSE-12498 to HSE-12500",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-153",
+  "sourceDoc": "Empty Container Management",
+  "idRange": "HSE-12501 to HSE-12513",
+  "loadedCount": 13,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-154",
+  "sourceDoc": "Occupational Health Hazard Assessment (OHHA)",
+  "idRange": "HSE-12514 to HSE-12516",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-155",
+  "sourceDoc": "Waste Minimization Assessments",
+  "idRange": "HSE-12517 to HSE-12518",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-156",
+  "sourceDoc": "Disposal of Wastewater from Cleaning, Flushing and Dewatering Pipelines and Vessels",
+  "idRange": "HSE-12519 to HSE-12530",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-157",
+  "sourceDoc": "Biodiversity Protection Areas (Designation and Management)",
+  "idRange": "HSE-12531 to HSE-12535",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-158",
+  "sourceDoc": "Hearing Conservation Program (HCP)",
+  "idRange": "HSE-12536 to HSE-12545",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-159",
+  "sourceDoc": "Flare System Purge Gas Optimization",
+  "idRange": "HSE-12546 to HSE-12555",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-161",
+  "sourceDoc": "Requirements for the Classification, Location, and Response Times of Saudi Aramco Fire Stations",
+  "idRange": "HSE-12556 to HSE-12563",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-162",
+  "sourceDoc": "Safety Integrity Level Assignment & Verification",
+  "idRange": "HSE-12564 to HSE-12569",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-163",
+  "sourceDoc": "High Integrity Protection Systems Design Requirements",
+  "idRange": "HSE-12570 to HSE-12579",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-164",
+  "sourceDoc": "Risk Assessment Requirements for High Integrity Protection Systems",
+  "idRange": "HSE-12580 to HSE-12589",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-165",
+  "sourceDoc": "Pressure Relief Valves - Routine Test, Inspection, Quality Assurance and Regulation",
+  "idRange": "HSE-12590 to HSE-12599",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-166",
+  "sourceDoc": "Environmental Impact Assessment & Permitting Process",
+  "idRange": "HSE-12601 to HSE-12608",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-167",
+  "sourceDoc": "Marine Trenching, Dredging, and Landfilling Approval and Permitting",
+  "idRange": "HSE-12609 to HSE-12615",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-168",
+  "sourceDoc": "Installation of Hot-tap and Line-stop Connections by Saudi Aramco Approved Contractors",
+  "idRange": "HSE-12616 to HSE-12627",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-169",
+  "sourceDoc": "Wastewater Treatment, Reuse and Disposal",
+  "idRange": "HSE-12628 to HSE-12637",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-170",
+  "sourceDoc": "Excavation and Backfill",
+  "idRange": "HSE-12638 to HSE-12642",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-172",
+  "sourceDoc": "Marine Department Safety Management System",
+  "idRange": "HSE-12643 to HSE-12648",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-175",
+  "sourceDoc": "WCO&PED SMS Process 9.01: Incident Reporting Investigation and Analysis",
+  "idRange": "HSE-12649 to HSE-12651",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-176",
+  "sourceDoc": "Marine Department Emergency Response Plan",
+  "idRange": "HSE-12652 to HSE-12658",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-177",
+  "sourceDoc": "Utilities Department Emergency Response Plan",
+  "idRange": "HSE-12659 to HSE-12664",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-178",
+  "sourceDoc": "SAWCOD Emergency Response Plan Overview (ERP HSIM.001)",
+  "idRange": "HSE-12665 to HSE-12670",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-179",
+  "sourceDoc": "2020 Emergency Response Guidebook",
+  "idRange": "HSE-12671 to HSE-12695",
+  "loadedCount": 25,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-180",
+  "sourceDoc": "2020 Emergency Response Guidebook",
+  "idRange": "HSE-12696 to HSE-12715",
+  "loadedCount": 20,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-181",
+  "sourceDoc": "2020 Emergency Response Guidebook",
+  "idRange": "HSE-12716 to HSE-12727",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-176B",
+  "sourceDoc": "Marine Department Emergency Response Plan and 1 more",
+  "idRange": "HSE-12728 to HSE-12729",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-182",
+  "sourceDoc": "Confined Space Entry (2020 LTP Classroom Edition)",
+  "idRange": "HSE-12730 to HSE-12739",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-183",
+  "sourceDoc": "Confined Space: A Guide to Safe Entry",
+  "idRange": "HSE-12740 to HSE-12746",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-184",
+  "sourceDoc": "Saudi Aramco Lifesaving Rules: Safety - Get the Basics Right",
+  "idRange": "HSE-12747 to HSE-12751",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-185",
+  "sourceDoc": "Saudi Aramco Ports and Terminals Rules, Regulations, and General Information (2025 Edition)",
+  "idRange": "HSE-12752 to HSE-12768",
+  "loadedCount": 17,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-186",
+  "sourceDoc": "Updated GI and CSM Awareness (July 2025)",
+  "idRange": "HSE-12769 to HSE-12773",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-187",
+  "sourceDoc": "Safety Management Guide 07-005: Application of Saudi Aramco Building Code to Contractor Camp and Project Support Buildings",
+  "idRange": "HSE-12774 to HSE-12787",
+  "loadedCount": 14,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-182B",
+  "sourceDoc": "Confined Space Entry (2020 LTP Classroom Edition)",
+  "idRange": "HSE-12788 to HSE-12793",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-187B",
+  "sourceDoc": "Safety Management Guide 07-005: Application of Saudi Aramco Building Code to Contractor Camp and Project Support Buildings",
+  "idRange": "HSE-12794 to HSE-12804",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-185B",
+  "sourceDoc": "Saudi Aramco Ports and Terminals Rules, Regulations, and General Information (2025 Edition)",
+  "idRange": "HSE-12805 to HSE-12816",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-050C",
+  "sourceDoc": "Traffic Safety Requirements",
+  "idRange": "HSE-12817 to HSE-12818",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-105B",
+  "sourceDoc": "Land Transport Cargo Securement",
+  "idRange": "HSE-12819 to HSE-12828",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-103B",
+  "sourceDoc": "Excavations and Shoring",
+  "idRange": "HSE-12829 to HSE-12835",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "ERG 2020",
+  "sourceDoc": "2020 Emergency Response Guidebook",
+  "idRange": "HSE-12836 to HSE-12847",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "Utilities Dept ERP",
+  "sourceDoc": "Utilities Department Emergency Response Plan",
+  "idRange": "HSE-12848 to HSE-12856",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "Marine Dept ERP",
+  "sourceDoc": "Marine Department Emergency Response Plan",
+  "idRange": "HSE-12857 to HSE-12866",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "Marine Dept SMS",
+  "sourceDoc": "Marine Department Safety Management System",
+  "idRange": "HSE-12867 to HSE-12874",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "CSEBOOKLET",
+  "sourceDoc": "Confined Space: A Guide to Safe Entry",
+  "idRange": "HSE-12875 to HSE-12880",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-6143",
+  "sourceDoc": "Requirements for the Classification, Location, and Response Times of Saudi Aramco Fire Stations",
+  "idRange": "HSE-12881 to HSE-12886",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAES-B-017",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-017 Fire Water System Design",
+  "idRange": "HSE-12887 to HSE-12896",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-179C",
+  "sourceDoc": "2020 Emergency Response Guidebook",
+  "idRange": "HSE-12897 to HSE-12906",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-176E",
+  "sourceDoc": "Marine Department Emergency Response Plan",
+  "idRange": "HSE-12907 to HSE-12914",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-178B",
+  "sourceDoc": "SAWCOD Emergency Response Plan Overview (ERP HSIM.001)",
+  "idRange": "HSE-12915 to HSE-12922",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-107B",
+  "sourceDoc": "Saudi Aramco Safety Management Guide: Emergency Management",
+  "idRange": "HSE-12923 to HSE-12928",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-125B",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-055 Plant Layout",
+  "idRange": "HSE-12929 to HSE-12936",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-139B",
+  "sourceDoc": "Emergency Shutdown and Isolation Systems",
+  "idRange": "HSE-12937 to HSE-12944",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-016B",
+  "sourceDoc": "Saudi Aramco General Instruction 8.001 Safety Requirements for Scaffolds",
+  "idRange": "HSE-12945 to HSE-12951",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-172C",
+  "sourceDoc": "Marine Department Safety Management System",
+  "idRange": "HSE-12952 to HSE-12957",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-177C",
+  "sourceDoc": "Utilities Department Emergency Response Plan",
+  "idRange": "HSE-12958 to HSE-12963",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-145C",
+  "sourceDoc": "Radiation Protection for Industrial Radiography",
+  "idRange": "HSE-12964 to HSE-12970",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-029C",
+  "sourceDoc": "Saudi Aramco General Instruction 2.721 Electrical Arc Flash Hazard Mitigation",
+  "idRange": "HSE-12971 to HSE-12976",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-079B",
+  "sourceDoc": "Basic Life Support (BLS) Heartsaver Automated External Defibrillator (AED) / Standard First Aid (SFA) and First Aid Kit",
+  "idRange": "HSE-12977 to HSE-12979",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-018B",
+  "sourceDoc": "Saudi Aramco General Instruction 1021.000 Street and Road Closure: Excavations, Reinstatement and Traffic Controls",
+  "idRange": "HSE-12980 to HSE-12984",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-066C",
+  "sourceDoc": "Inspection, Testing, & Maintenance of Fire Protection Equipment",
+  "idRange": "HSE-12985 to HSE-12991",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-105C",
+  "sourceDoc": "Land Transport Cargo Securement",
+  "idRange": "HSE-12992 to HSE-12998",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-103C",
+  "sourceDoc": "Excavations and Shoring",
+  "idRange": "HSE-12999 to HSE-13004",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-123C",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-017 Fire Water System Design",
+  "idRange": "HSE-13005 to HSE-13012",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-049C",
+  "sourceDoc": "Traffic and Vehicle Safety",
+  "idRange": "HSE-13013 to HSE-13018",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-053D",
+  "sourceDoc": "Administration Procedure of Contractor Camps / Parks and Construction Camps",
+  "idRange": "HSE-13019 to HSE-13024",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-091B",
+  "sourceDoc": "Waste Management",
+  "idRange": "HSE-13025 to HSE-13029",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-169B",
+  "sourceDoc": "Wastewater Treatment, Reuse and Disposal",
+  "idRange": "HSE-13030 to HSE-13036",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-017B",
+  "sourceDoc": "Saudi Aramco General Instruction 2.102 Pressure Testing Safely",
+  "idRange": "HSE-13037 to HSE-13039",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-024B",
+  "sourceDoc": "Saudi Aramco General Instruction 7.028 Crane Lifts: Types and Procedures",
+  "idRange": "HSE-13040 to HSE-13045",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-026B",
+  "sourceDoc": "Saudi Aramco General Instruction 7.030 Inspection and Testing Requirements for Elevating/Lifting Equipment",
+  "idRange": "HSE-13046 to HSE-13050",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-087B",
+  "sourceDoc": "Transportation of Dangerous Goods Onboard Saudi Aramco Aircraft",
+  "idRange": "HSE-13051 to HSE-13055",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-093B",
+  "sourceDoc": "Blasting Near Existing Facilities",
+  "idRange": "HSE-13056 to HSE-13062",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-128B",
+  "sourceDoc": "Onshore and Nearshore Pipeline Safety",
+  "idRange": "HSE-13063 to HSE-13068",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-129B",
+  "sourceDoc": "Electrical Area Classification",
+  "idRange": "HSE-13069 to HSE-13074",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-013B",
+  "sourceDoc": "Saudi Aramco General Instruction 2.709 Gas Testing Using Portable Gas Monitors",
+  "idRange": "HSE-13075 to HSE-13079",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-014B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.012 Isolation, Lockout and Use of Hold Tags",
+  "idRange": "HSE-13080 to HSE-13083",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-015B",
+  "sourceDoc": "Saudi Aramco General Instruction 1780.001 Atmosphere-Supplying Respirators",
+  "idRange": "HSE-13084 to HSE-13086",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-020B",
+  "sourceDoc": "Saudi Aramco General Instruction 7.024 Marine and Offshore Crane, Hoist, and Rigging Operations",
+  "idRange": "HSE-13087 to HSE-13089",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-023B",
+  "sourceDoc": "Saudi Aramco General Instruction 7.027 Crane Suspended Personnel Platform (Manbasket) Operations",
+  "idRange": "HSE-13090 to HSE-13092",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-027B",
+  "sourceDoc": "Saudi Aramco General Instruction 2.702 Moving Drilling Rigs, High Clearance Equipment/Loads, or Operating Cranes Under or Near Powerlines",
+  "idRange": "HSE-13093 to HSE-13095",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-027C",
+  "sourceDoc": "Saudi Aramco Safety Handbook",
+  "idRange": "HSE-13096",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-021B",
+  "sourceDoc": "Saudi Aramco General Instruction 7.025 Heavy Equipment Operator and Rigger Testing and Certification",
+  "idRange": "HSE-13097 to HSE-13101",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-028B",
+  "sourceDoc": "Saudi Aramco General Instruction 7.031 Equipment Services",
+  "idRange": "HSE-13102 to HSE-13103",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-030B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.008 Restriction of Portable Electrical / Electronic Devices",
+  "idRange": "HSE-13104 to HSE-13106",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-031B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.021 Abrasive Blasting Operations",
+  "idRange": "HSE-13107 to HSE-13113",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-034B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.020 Personal Flotation Devices (PFDs) for Work On, Over or Near Water",
+  "idRange": "HSE-13114 to HSE-13119",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-035B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.001 Notification Requirements for Incidents",
+  "idRange": "HSE-13120 to HSE-13124",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-019B",
+  "sourceDoc": "Saudi Aramco General Instruction 0006.033 Simultaneous Operations (SIMOPS)",
+  "idRange": "HSE-13125 to HSE-13128",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-022B",
+  "sourceDoc": "Saudi Aramco General Instruction 7.026 Crane and Heavy Equipment Incident Reporting and Investigation Procedures",
+  "idRange": "HSE-13129 to HSE-13132",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-032B",
+  "sourceDoc": "Saudi Aramco General Instruction 8.002 Safety Spectacles",
+  "idRange": "HSE-13133 to HSE-13135",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-033B",
+  "sourceDoc": "Saudi Aramco General Instruction 8.005 Protective (Safety) Footwear",
+  "idRange": "HSE-13136 to HSE-13138",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-037B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.004 Near Miss Reporting Process",
+  "idRange": "HSE-13139 to HSE-13142",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-038B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.005 Reporting, Investigation and Recording of Injuries/Occupational Illnesses",
+  "idRange": "HSE-13143 to HSE-13146",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-039B",
+  "sourceDoc": "Saudi Aramco General Instruction 6.007 Reporting of Contractor On-Job Injuries/Occupational Illnesses",
+  "idRange": "HSE-13147 to HSE-13150",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-044B",
+  "sourceDoc": "Loss Prevention Compliance Reviews",
+  "idRange": "HSE-13151 to HSE-13152",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-045B",
+  "sourceDoc": "Quarterly Safety Inspections",
+  "idRange": "HSE-13153 to HSE-13155",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-048B",
+  "sourceDoc": "Journey Management Program",
+  "idRange": "HSE-13156 to HSE-13158",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-060B",
+  "sourceDoc": "Rig Site Flare Gun and Communication Equipment",
+  "idRange": "HSE-13159 to HSE-13161",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-065B",
+  "sourceDoc": "Request for Air Medical Evacuation",
+  "idRange": "HSE-13162 to HSE-13163",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-068B",
+  "sourceDoc": "Firefighting Training - Company Personnel",
+  "idRange": "HSE-13164 to HSE-13167",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-069B",
+  "sourceDoc": "Reserve Fire Brigades",
+  "idRange": "HSE-13168 to HSE-13171",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-070B",
+  "sourceDoc": "Hazardous Material Emergency Response",
+  "idRange": "HSE-13172 to HSE-13174",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-071B",
+  "sourceDoc": "Report of Fire, Emergency, or False Alarm",
+  "idRange": "HSE-13175 to HSE-13176",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-072B",
+  "sourceDoc": "Offshore Oil Spill Contingency Plan",
+  "idRange": "HSE-13177 to HSE-13179",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-073B",
+  "sourceDoc": "Inland Oil Spill Response",
+  "idRange": "HSE-13180 to HSE-13182",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-074B",
+  "sourceDoc": "Offshore Oil Spill Reporting Procedures",
+  "idRange": "HSE-13183 to HSE-13184",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-077B",
+  "sourceDoc": "Implementing Occupational Health Aspects of Loss Prevention Policy",
+  "idRange": "HSE-13185 to HSE-13187",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-082B",
+  "sourceDoc": "Ionizing Radiation Protection Requirements for Analytical X-Ray Equipment",
+  "idRange": "HSE-13188 to HSE-13190",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-056B",
+  "sourceDoc": "Saudi Aramco Corporate Crisis & Continuity Management (CC&CM)",
+  "idRange": "HSE-13191",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-085B",
+  "sourceDoc": "Hazardous Materials Communication (HAZCOM) Program",
+  "idRange": "HSE-13192 to HSE-13195",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-086B",
+  "sourceDoc": "Implementing the Saudi Aramco Sanitary Code",
+  "idRange": "HSE-13196",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-090B",
+  "sourceDoc": "Procedures & Guidelines for Handling Polychlorinated Biphenyls (PCBs)",
+  "idRange": "HSE-13197 to HSE-13201",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-092B",
+  "sourceDoc": "Refrigerant Management",
+  "idRange": "HSE-13202 to HSE-13205",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-094B",
+  "sourceDoc": "Permission to be Obtained Before Starting Large Electric Motors",
+  "idRange": "HSE-13206 to HSE-13207",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-098B_SMG02002",
+  "sourceDoc": "Qualitative Risk Assessment Guide",
+  "idRange": "HSE-13208 to HSE-13209",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-099B_SMG06003",
+  "sourceDoc": "Job Safety Analysis (JSA) Guide",
+  "idRange": "HSE-13210 to HSE-13213",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-100B_SMG09001",
+  "sourceDoc": "Root Cause Analysis for Incident Investigations",
+  "idRange": "HSE-13214",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-101B_SMG06006",
+  "sourceDoc": "Work Permit Reviews Guide",
+  "idRange": "HSE-13215 to HSE-13216",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-104B_SMG06001",
+  "sourceDoc": "Flame Resistant Clothing Safety Management Guide",
+  "idRange": "HSE-13217 to HSE-13219",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-201_OSHA3071",
+  "sourceDoc": "Job Hazard Analysis",
+  "idRange": "HSE-13220 to HSE-13229",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-202_OSHA3138",
+  "sourceDoc": "Permit-Required Confined Spaces",
+  "idRange": "HSE-13230 to HSE-13239",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-203_OSHA3120",
+  "sourceDoc": "Control of Hazardous Energy (Lockout/Tagout)",
+  "idRange": "HSE-13240 to HSE-13248",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-204_OSHA3146",
+  "sourceDoc": "Fall Protection in Construction",
+  "idRange": "HSE-13249 to HSE-13250",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-205_OSHA3150",
+  "sourceDoc": "A Guide to Scaffold Use in the Construction Industry",
+  "idRange": "HSE-13251 to HSE-13259",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-206_OSHA3124",
+  "sourceDoc": "Stairways and Ladders: A Guide to OSHA Rules",
+  "idRange": "HSE-13260 to HSE-13263",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-207_OSHA2226",
+  "sourceDoc": "Trenching and Excavation Safety",
+  "idRange": "HSE-13264 to HSE-13269",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-204B_OSHA3146_REF",
+  "sourceDoc": "Fall Protection in Construction",
+  "idRange": "HSE-13270 to HSE-13276",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-206B_OSHA3124_REF",
+  "sourceDoc": "Stairways and Ladders: A Guide to OSHA Rules",
+  "idRange": "HSE-13277",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-109B_SAESB008",
+  "sourceDoc": "Restrictions to Use of Cellars, Pits, and Trenches",
+  "idRange": "HSE-13278 to HSE-13280",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-110B_SAESB009",
+  "sourceDoc": "Fire/Blast Protection and Safety Requirements for Offshore Production Facilities",
+  "idRange": "HSE-13281 to HSE-13290",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-111B_SAESB019",
+  "sourceDoc": "Portable, Mobile, and Special Fixed Firefighting Equipment",
+  "idRange": "HSE-13291 to HSE-13299",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-112B_SAESB053",
+  "sourceDoc": "Equipment and Piping Protective Guarding",
+  "idRange": "HSE-13300 to HSE-13303",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-113B_SAESB054",
+  "sourceDoc": "Access, Egress, and Materials Handling for Plant Facilities",
+  "idRange": "HSE-13304 to HSE-13313",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-114B_SAESB057",
+  "sourceDoc": "Safety Requirements: Refrigerated and Pressure Storage Tanks and Vessels",
+  "idRange": "HSE-13314 to HSE-13323",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-115B_SAESB058",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-058 Emergency Shutdown, Isolation, and Depressuring",
+  "idRange": "HSE-13324 to HSE-13333",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-116B_SAESB062",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-062 Onshore Wellsite Safety",
+  "idRange": "HSE-13334 to HSE-13343",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-117B_SAESB063",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-063 Aviation Obstruction Marking and Lighting",
+  "idRange": "HSE-13344",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-118B_SAESB067",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-067 Safety Identification and Safety Colors",
+  "idRange": "HSE-13345 to HSE-13353",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-119B_SAESB070",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-070 Fire and Safety Requirements for Bulk Plants, Air Fueling Terminals and Sulfur Loading/Unloading Facilities",
+  "idRange": "HSE-13354 to HSE-13363",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-120B_SAESB005",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-005 Spacing and Diking for Atmospheric and Low-Pressure Tanks",
+  "idRange": "HSE-13364 to HSE-13371",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-121B_SAESB006",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-006 Fireproofing for Plants",
+  "idRange": "HSE-13372 to HSE-13379",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-122B_SAESB014",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-014 Safety Requirements for Plant and Operations Support Buildings",
+  "idRange": "HSE-13380 to HSE-13388",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-124B_SAESB018",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-018 Foam Systems",
+  "idRange": "HSE-13389 to HSE-13398",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-126B_SAESB060",
+  "sourceDoc": "Saudi Aramco Engineering Standard SAES-B-060 Fire Protection for Piers, Wharves, and Sea Islands",
+  "idRange": "HSE-13399 to HSE-13408",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-130B_SAESB069",
+  "sourceDoc": "SAES-B-069 Emergency Eyewashes and Showers",
+  "idRange": "HSE-13409 to HSE-13417",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-131B_SAESB071",
+  "sourceDoc": "SAES-B-071 Community and Facility Wide-Area Alerting Systems",
+  "idRange": "HSE-13418 to HSE-13425",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-132B_SAESA105",
+  "sourceDoc": "SAES-A-105 Noise Control",
+  "idRange": "HSE-13426 to HSE-13428",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-133B_SAESA102",
+  "sourceDoc": "SAES-A-102 Ambient Air Quality and Source Emissions Standards",
+  "idRange": "HSE-13429 to HSE-13437",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-134B_SAESA103",
+  "sourceDoc": "SAES-A-103 Discharges to the Marine Environment",
+  "idRange": "HSE-13438 to HSE-13446",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-135B_SAESA210",
+  "sourceDoc": "SAES-A-210 Management of Pyrophoric Wastes",
+  "idRange": "HSE-13447 to HSE-13451",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-136B_SAESS007",
+  "sourceDoc": "SAES-S-007 Solid Waste Landfill Standard",
+  "idRange": "HSE-13452 to HSE-13456",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-137C_SAESJ505",
+  "sourceDoc": "SAES-J-505 Combustible Gas and Hydrogen Sulfide in Air Detection Systems",
+  "idRange": "HSE-13457 to HSE-13465",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAES-J-903",
+  "sourceDoc": "SAES-J-903 Intrinsically Safe Systems",
+  "idRange": "HSE-13466 to HSE-13473",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAES-H-102",
+  "sourceDoc": "SAES-H-102 Safety Requirements for Coating Applications",
+  "idRange": "HSE-13474 to HSE-13479",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAES-L-125",
+  "sourceDoc": "SAES-L-125 Safety Instruction Sheet for Piping and Pipelines",
+  "idRange": "HSE-13480 to HSE-13485",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-368",
+  "sourceDoc": "SAEP-368 Alarm Management",
+  "idRange": "HSE-13486 to HSE-13494",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-46",
+  "sourceDoc": "SAEP-46 Chemical Hygiene Plan (CHP)",
+  "idRange": "HSE-13495 to HSE-13500",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-144",
+  "sourceDoc": "SAEP-144 Multi-phase Flow Meters Radioactive Sources Handling and Management Procedure",
+  "idRange": "HSE-13501 to HSE-13506",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-336",
+  "sourceDoc": "SAEP-336 Radiation Emergency Drill Planning",
+  "idRange": "HSE-13507 to HSE-13511",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-358",
+  "sourceDoc": "SAEP-358 Management of Technologically Enhanced Naturally Occurring Radioactive Material (NORM)",
+  "idRange": "HSE-13512 to HSE-13518",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-370",
+  "sourceDoc": "SAEP-370 Transportation of Radioactive Material",
+  "idRange": "HSE-13519 to HSE-13526",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-65",
+  "sourceDoc": "SAEP-65 Empty Container Management",
+  "idRange": "HSE-13527 to HSE-13535",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-66",
+  "sourceDoc": "SAEP-66 Occupational Health Hazard Assessment (OHHA)",
+  "idRange": "HSE-13536 to HSE-13537",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-327",
+  "sourceDoc": "SAEP-327 Disposal of Wastewater from Cleaning, Flushing and Dewatering Pipelines and Vessels",
+  "idRange": "HSE-13538 to HSE-13545",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-359",
+  "sourceDoc": "SAEP-359 Biodiversity Protection Areas (Designation and Management)",
+  "idRange": "HSE-13546 to HSE-13547",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-371",
+  "sourceDoc": "Hearing Conservation Program (HCP)",
+  "idRange": "HSE-13548 to HSE-13553",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-405",
+  "sourceDoc": "Flare System Purge Gas Optimization",
+  "idRange": "HSE-13554 to HSE-13558",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-250",
+  "sourceDoc": "Safety Integrity Level Assignment & Verification",
+  "idRange": "HSE-13559 to HSE-13561",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-354",
+  "sourceDoc": "High Integrity Protection Systems Design Requirements",
+  "idRange": "HSE-13562 to HSE-13568",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-149",
+  "sourceDoc": "Risk Assessment Requirements for High Integrity Protection Systems",
+  "idRange": "HSE-13569 to HSE-13574",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-319",
+  "sourceDoc": "Pressure Relief Valves - Routine Test, Inspection, Quality Assurance and Regulation",
+  "idRange": "HSE-13575 to HSE-13583",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-339",
+  "sourceDoc": "Marine Trenching, Dredging, and Landfilling Approval and Permitting",
+  "idRange": "HSE-13584 to HSE-13587",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAEP-320",
+  "sourceDoc": "Installation of Hot-tap and Line-stop Connections by Saudi Aramco Approved Contractors",
+  "idRange": "HSE-13588 to HSE-13595",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "SAES-A-114",
+  "sourceDoc": "Excavation and Backfill",
+  "idRange": "HSE-13596 to HSE-13599",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3138",
+  "sourceDoc": "Permit-Required Confined Spaces",
+  "idRange": "HSE-13600",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3150",
+  "sourceDoc": "A Guide to Scaffold Use in the Construction Industry",
+  "idRange": "HSE-13601",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3124",
+  "sourceDoc": "Stairways and Ladders: A Guide to OSHA Rules",
+  "idRange": "HSE-13602",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 2226",
+  "sourceDoc": "Trenching and Excavation Safety",
+  "idRange": "HSE-13603",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3075",
+  "sourceDoc": "Controlling Electrical Hazards",
+  "idRange": "HSE-13604 to HSE-13633",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3080",
+  "sourceDoc": "Hand and Power Tools",
+  "idRange": "HSE-13610 to HSE-13634",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3433",
+  "sourceDoc": "Small Entity Compliance Guide for the Final Rule for Cranes and Derricks in Construction",
+  "idRange": "HSE-13613 to HSE-13620",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3151",
+  "sourceDoc": "Personal Protective Equipment",
+  "idRange": "HSE-13621 to HSE-13624",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3352",
+  "sourceDoc": "Assigned Protection Factors for the Revised Respiratory Protection Standard",
+  "idRange": "HSE-13625 to HSE-13632",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3074",
+  "sourceDoc": "Hearing Conservation",
+  "idRange": "HSE-13635 to HSE-13641",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 4185",
+  "sourceDoc": "Temporary Worker Initiative Bulletin No. 12: Exposure to Outdoor and Indoor Heat-Related Hazards",
+  "idRange": "HSE-13642 to HSE-13646",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3902",
+  "sourceDoc": "Small Entity Compliance Guide for the Respirable Crystalline Silica Standard for Construction",
+  "idRange": "HSE-13647 to HSE-13654",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3132",
+  "sourceDoc": "Process Safety Management",
+  "idRange": "HSE-13655 to HSE-13662",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3133",
+  "sourceDoc": "Process Safety Management Guidelines for Compliance",
+  "idRange": "HSE-13663 to HSE-13667",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3918",
+  "sourceDoc": "Process Safety Management for Petroleum Refineries",
+  "idRange": "HSE-13668 to HSE-13674",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3909",
+  "sourceDoc": "Process Safety Management for Storage Facilities",
+  "idRange": "HSE-13675 to HSE-13680",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3763",
+  "sourceDoc": "Hydraulic Fracturing and Flowback Hazards Other than Respirable Silica",
+  "idRange": "HSE-13681 to HSE-13687",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3114",
+  "sourceDoc": "Hazardous Waste Operations and Emergency Response",
+  "idRange": "HSE-13688 to HSE-13693",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3388",
+  "sourceDoc": "Safety and Health Awareness for Oil Spill Cleanup Workers",
+  "idRange": "HSE-13694 to HSE-13700",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3122",
+  "sourceDoc": "Principal Emergency Response and Preparedness Requirements and Guidance",
+  "idRange": "HSE-13701 to HSE-13705",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3088",
+  "sourceDoc": "How to Plan for Workplace Emergencies and Evacuations",
+  "idRange": "HSE-13706 to HSE-13711",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3317",
+  "sourceDoc": "Best Practices Guide: Fundamentals of a Workplace First-Aid Program",
+  "idRange": "HSE-13712 to HSE-13716",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3185",
+  "sourceDoc": "Saving Sudden Cardiac Arrest Victims in the Workplace: Automated External Defibrillators",
+  "idRange": "HSE-13717 to HSE-13720",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3886",
+  "sourceDoc": "Recommended Practices for Safety and Health Programs in Construction",
+  "idRange": "HSE-13721 to HSE-13727",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "OSHA 3970",
+  "sourceDoc": "Using Leading Indicators to Improve Safety and Health Outcomes",
+  "idRange": "HSE-13728 to HSE-13733",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "HSG250",
+  "sourceDoc": "Guidance on permit-to-work systems: A guide for the petroleum, chemical and allied industries",
+  "idRange": "HSE-13734 to HSE-13736",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "HSG253",
+  "sourceDoc": "The safe isolation of plant and equipment",
+  "idRange": "HSE-13737 to HSE-13741",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "L101",
+  "sourceDoc": "Safe work in confined spaces: Confined Spaces Regulations 1997 Approved Code of Practice and guidance",
+  "idRange": "HSE-13742 to HSE-13745",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "INDG401",
+  "sourceDoc": "Working at height: A brief guide",
+  "idRange": "HSE-13746 to HSE-13748",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "L113",
+  "sourceDoc": "Safe use of lifting equipment: Lifting Operations and Lifting Equipment Regulations 1998 Approved Code of Practice and guidance",
+  "idRange": "HSE-13749 to HSE-13753",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "L22",
+  "sourceDoc": "Safe use of work equipment: Provision and Use of Work Equipment Regulations 1998 Approved Code of Practice and guidance",
+  "idRange": "HSE-13754 to HSE-13755",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "L138",
+  "sourceDoc": "Dangerous substances and explosive atmospheres: Dangerous Substances and Explosive Atmospheres Regulations 2002 Approved Code of Practice and guidance",
+  "idRange": "HSE-13756 to HSE-13760",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "HSG47",
+  "sourceDoc": "Avoiding danger from underground services",
+  "idRange": "HSE-13761 to HSE-13766",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-238",
+  "sourceDoc": "HSG168 Fire safety in construction (UK HSE guidance)",
+  "idRange": "HSE-13767 to HSE-13774",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-239",
+  "sourceDoc": "HSG176 Storage of flammable liquids in tanks (UK HSE guidance) and 1 more",
+  "idRange": "HSE-13775 to HSE-13785",
+  "loadedCount": 11,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-240",
+  "sourceDoc": "HSG65 Managing for health and safety (UK HSE guidance)",
+  "idRange": "HSE-13786 to HSE-13791",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-241",
+  "sourceDoc": "HSG254 Developing process safety indicators (UK HSE guidance)",
+  "idRange": "HSE-13792 to HSE-13797",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-242",
+  "sourceDoc": "HSG48 Reducing error and influencing behaviour (UK HSE guidance)",
+  "idRange": "HSE-13798 to HSE-13805",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-243",
+  "sourceDoc": "IOGP Report 459 Life-Saving Rules (IOGP report)",
+  "idRange": "HSE-13806 to HSE-13811",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-244",
+  "sourceDoc": "ILO Code of practice: Safety and health in construction (ILO code of practice)",
+  "idRange": "HSE-13812 to HSE-13820",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-245",
+  "sourceDoc": "Guidelines on occupational safety and health management systems (ILO-OSH 2001)",
+  "idRange": "HSE-13821 to HSE-13826",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-246",
+  "sourceDoc": "NIOSH Pocket Guide to Chemical Hazards (DHHS Publication No. 2005-149)",
+  "idRange": "HSE-13827 to HSE-13832",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-248",
+  "sourceDoc": "Procedural Guidelines - Direct Sun and Heat Stress (Ministry of Human Resources and Social Development)",
+  "idRange": "HSE-13833 to HSE-13837",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-249",
+  "sourceDoc": "ISO 45001:2018 Occupational health and safety management systems - Requirements with guidance for use",
+  "idRange": "HSE-13838 to HSE-13843",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-250",
+  "sourceDoc": "NQA ISO 45001:2018 Occupational Health & Safety Implementation Guide",
+  "idRange": "HSE-13844 to HSE-13847",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-251",
+  "sourceDoc": "ISO 45001: A Trade Union Guide (European Trade Union Confederation)",
+  "idRange": "HSE-13848 to HSE-13852",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-252",
+  "sourceDoc": "ISO 45001 Questions and Answers (ISO/TC 283 and UNIDO)",
+  "idRange": "HSE-13853 to HSE-13856",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-253",
+  "sourceDoc": "ISO management standard for Occupational Health and Safety, ISO 45001:2018, is published! (Kiwa Group)",
+  "idRange": "HSE-13857 to HSE-13858",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-254",
+  "sourceDoc": "Information Guide I.S. ISO 45001:2018 Occupational Health & Safety Management (MD-19-02 Rev 5)",
+  "idRange": "HSE-13859 to HSE-13861",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-255",
+  "sourceDoc": "Investigating accidents and incidents: A workbook for employers, unions, safety representatives and safety professionals (HSG245)",
+  "idRange": "HSE-13862 to HSE-13864",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-256",
+  "sourceDoc": "Electricity at work: Safe working practices (HSG85)",
+  "idRange": "HSE-13865 to HSE-13868",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-257",
+  "sourceDoc": "EH40/2005 Workplace exposure limits (Health and Safety Executive)",
+  "idRange": "HSE-13869 to HSE-13873",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-258",
+  "sourceDoc": "Managing contractors: A guide for employers (HSG159)",
+  "idRange": "HSE-13874 to HSE-13876",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-259",
+  "sourceDoc": "ISO 45001:2018/Amd 1:2024 Occupational health and safety management systems - Amendment 1: Climate action changes",
+  "idRange": "HSE-13877",
+  "loadedCount": 1,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-260",
+  "sourceDoc": "IOGP Process Safety Fundamentals A1 Poster and 1 more",
+  "idRange": "HSE-13878 to HSE-13882",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-261",
+  "sourceDoc": "Guide to Occupational Hazard Benefits, Social Insurance System 1445 H",
+  "idRange": "HSE-13883 to HSE-13886",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-262",
+  "sourceDoc": "Injured Person's Rights under the Social Insurance Law (2023 AD)",
+  "idRange": "HSE-13887 to HSE-13888",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-263",
+  "sourceDoc": "Executive Regulation For Noise (MEWA)",
+  "idRange": "HSE-13889 to HSE-13894",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-264",
+  "sourceDoc": "Identifying Hazard Control Options: The Hierarchy of Controls",
+  "idRange": "HSE-13895 to HSE-13897",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-265",
+  "sourceDoc": "Managing Psychosocial Hazards at Work Code of Practice (SafeWork SA, Australia)",
+  "idRange": "HSE-13898 to HSE-13903",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-266",
+  "sourceDoc": "Executive Regulation For Air Quality (MEWA)",
+  "idRange": "HSE-13904 to HSE-13907",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-267",
+  "sourceDoc": "Executive Regulations For the Protection of Aqueous Media from Pollution (NCEC) and 1 more",
+  "idRange": "HSE-13908 to HSE-13912",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-268",
+  "sourceDoc": "Executive Regulation For the Prevention and Remediation of Soil Pollution (NCEC)",
+  "idRange": "HSE-13913 to HSE-13916",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-267B",
+  "sourceDoc": "Executive Regulations For the Protection of Aqueous Media from Pollution (NCEC) and 1 more",
+  "idRange": "HSE-13917 to HSE-13918",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-269",
+  "sourceDoc": "Royal Commission Environmental Regulations 2015, Volume I: Regulations and Standards and 2 more",
+  "idRange": "HSE-13919 to HSE-13930",
+  "loadedCount": 12,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-270",
+  "sourceDoc": "Royal Commission Environmental Regulations 2015, Volume II: Environmental Permit Program",
+  "idRange": "HSE-13931 to HSE-13938",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-244B",
+  "sourceDoc": "ILO Code of practice: Safety and health in construction (ILO code of practice)",
+  "idRange": "HSE-13939 to HSE-13943",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-244C",
+  "sourceDoc": "ILO Code of practice: Safety and health in construction (ILO code of practice)",
+  "idRange": "HSE-13944 to HSE-13951",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-244D",
+  "sourceDoc": "ILO Code of practice: Safety and health in construction (ILO code of practice)",
+  "idRange": "HSE-13952 to HSE-13958",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-244E",
+  "sourceDoc": "ILO Code of practice: Safety and health in construction (ILO code of practice)",
+  "idRange": "HSE-13959 to HSE-13964",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-244F",
+  "sourceDoc": "ILO Code of practice: Safety and health in construction (ILO code of practice)",
+  "idRange": "HSE-13965 to HSE-13974",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-244G",
+  "sourceDoc": "ILO Code of practice: Safety and health in construction (ILO code of practice)",
+  "idRange": "HSE-13975 to HSE-13981",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-246B",
+  "sourceDoc": "NIOSH Pocket Guide to Chemical Hazards (DHHS Publication No. 2005-149)",
+  "idRange": "HSE-13982 to HSE-13991",
+  "loadedCount": 10,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-249B",
+  "sourceDoc": "ISO 45001:2018 Occupational health and safety management systems - Requirements with guidance for use",
+  "idRange": "HSE-13992 to HSE-13999",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-249C",
+  "sourceDoc": "ISO 45001:2018 Occupational health and safety management systems - Requirements with guidance for use",
+  "idRange": "HSE-14000 to HSE-14003",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-246C",
+  "sourceDoc": "NIOSH Pocket Guide to Chemical Hazards (DHHS Publication No. 2005-149)",
+  "idRange": "HSE-14004 to HSE-14011",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-255B",
+  "sourceDoc": "Investigating accidents and incidents: A workbook for employers, unions, safety representatives and safety professionals (HSG245)",
+  "idRange": "HSE-14012 to HSE-14014",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-230B",
+  "sourceDoc": "The safe isolation of plant and equipment",
+  "idRange": "HSE-14015 to HSE-14018",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-235B",
+  "sourceDoc": "Dangerous substances and explosive atmospheres: Dangerous Substances and Explosive Atmospheres Regulations 2002 Approved Code of Practice and guidance",
+  "idRange": "HSE-14019 to HSE-14025",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-238B",
+  "sourceDoc": "HSG168 Fire safety in construction (UK HSE guidance)",
+  "idRange": "HSE-14026 to HSE-14031",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-250B",
+  "sourceDoc": "NQA ISO 45001:2018 Occupational Health & Safety Implementation Guide",
+  "idRange": "HSE-14032 to HSE-14034",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-269B",
+  "sourceDoc": "Royal Commission Environmental Regulations 2015, Volume I: Regulations and Standards",
+  "idRange": "HSE-14035 to HSE-14039",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-229B",
+  "sourceDoc": "Guidance on permit-to-work systems: A guide for the petroleum, chemical and allied industries",
+  "idRange": "HSE-14040 to HSE-14043",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-231B",
+  "sourceDoc": "Safe work in confined spaces: Confined Spaces Regulations 1997 Approved Code of Practice and guidance",
+  "idRange": "HSE-14044 to HSE-14048",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-233B",
+  "sourceDoc": "Safe use of lifting equipment: Lifting Operations and Lifting Equipment Regulations 1998 Approved Code of Practice and guidance",
+  "idRange": "HSE-14049 to HSE-14054",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-234B",
+  "sourceDoc": "Safe use of work equipment: Provision and Use of Work Equipment Regulations 1998 Approved Code of Practice and guidance",
+  "idRange": "HSE-14055 to HSE-14059",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-245B",
+  "sourceDoc": "Guidelines on occupational safety and health management systems (ILO-OSH 2001)",
+  "idRange": "HSE-14060 to HSE-14062",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-236B",
+  "sourceDoc": "Avoiding danger from underground services",
+  "idRange": "HSE-14063 to HSE-14067",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-239B",
+  "sourceDoc": "HSG176 Storage of flammable liquids in tanks (UK HSE guidance)",
+  "idRange": "HSE-14068 to HSE-14073",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-240B",
+  "sourceDoc": "HSG65 Managing for health and safety (UK HSE guidance)",
+  "idRange": "HSE-14074 to HSE-14077",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-256B",
+  "sourceDoc": "Electricity at work: Safe working practices (HSG85)",
+  "idRange": "HSE-14078 to HSE-14083",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-257B",
+  "sourceDoc": "EH40/2005 Workplace exposure limits (Health and Safety Executive)",
+  "idRange": "HSE-14084 to HSE-14091",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-201B",
+  "sourceDoc": "Job Hazard Analysis",
+  "idRange": "HSE-14092 to HSE-14098",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-202B",
+  "sourceDoc": "Permit-Required Confined Spaces",
+  "idRange": "HSE-14099 to HSE-14101",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-203B",
+  "sourceDoc": "Control of Hazardous Energy (Lockout/Tagout) and 1 more",
+  "idRange": "HSE-14102 to HSE-14108",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-204C",
+  "sourceDoc": "Fall Protection in Construction",
+  "idRange": "HSE-14109 to HSE-14116",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-205B",
+  "sourceDoc": "A Guide to Scaffold Use in the Construction Industry",
+  "idRange": "HSE-14117 to HSE-14122",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-206C",
+  "sourceDoc": "Stairways and Ladders: A Guide to OSHA Rules",
+  "idRange": "HSE-14123 to HSE-14126",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-207C",
+  "sourceDoc": "Trenching and Excavation Safety",
+  "idRange": "HSE-14127 to HSE-14128",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-208C",
+  "sourceDoc": "Controlling Electrical Hazards",
+  "idRange": "HSE-14129 to HSE-14134",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-209C",
+  "sourceDoc": "Hand and Power Tools",
+  "idRange": "HSE-14135 to HSE-14139",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-210B",
+  "sourceDoc": "Small Entity Compliance Guide for the Final Rule for Cranes and Derricks in Construction",
+  "idRange": "HSE-14140 to HSE-14145",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-211B",
+  "sourceDoc": "Personal Protective Equipment",
+  "idRange": "HSE-14146 to HSE-14149",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-212B",
+  "sourceDoc": "Assigned Protection Factors for the Revised Respiratory Protection Standard",
+  "idRange": "HSE-14150 to HSE-14153",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-213B",
+  "sourceDoc": "Hearing Conservation",
+  "idRange": "HSE-14154 to HSE-14155",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-214B",
+  "sourceDoc": "Temporary Worker Initiative Bulletin No. 12: Exposure to Outdoor and Indoor Heat-Related Hazards",
+  "idRange": "HSE-14156 to HSE-14157",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-215B",
+  "sourceDoc": "Small Entity Compliance Guide for the Respirable Crystalline Silica Standard for Construction",
+  "idRange": "HSE-14158 to HSE-14163",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-216B",
+  "sourceDoc": "Process Safety Management",
+  "idRange": "HSE-14164 to HSE-14168",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-217B",
+  "sourceDoc": "Process Safety Management Guidelines for Compliance",
+  "idRange": "HSE-14169 to HSE-14173",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-218B",
+  "sourceDoc": "Process Safety Management for Petroleum Refineries",
+  "idRange": "HSE-14174 to HSE-14179",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-219B",
+  "sourceDoc": "Process Safety Management for Storage Facilities",
+  "idRange": "HSE-14180 to HSE-14184",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-220B",
+  "sourceDoc": "Hydraulic Fracturing and Flowback Hazards Other than Respirable Silica",
+  "idRange": "HSE-14185 to HSE-14190",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-221B",
+  "sourceDoc": "Hazardous Waste Operations and Emergency Response",
+  "idRange": "HSE-14191 to HSE-14196",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-222B",
+  "sourceDoc": "Safety and Health Awareness for Oil Spill Cleanup Workers",
+  "idRange": "HSE-14197 to HSE-14202",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-223B",
+  "sourceDoc": "Principal Emergency Response and Preparedness Requirements and Guidance",
+  "idRange": "HSE-14203 to HSE-14208",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-224B",
+  "sourceDoc": "How to Plan for Workplace Emergencies and Evacuations",
+  "idRange": "HSE-14209 to HSE-14212",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-225B",
+  "sourceDoc": "OSHA 3317-06N: Best Practices Guide - Fundamentals of a Workplace First-Aid Program",
+  "idRange": "HSE-14213 to HSE-14215",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-226B",
+  "sourceDoc": "OSHA 3185-09N: Saving Sudden Cardiac Arrest Victims in the Workplace - Automated External Defibrillators",
+  "idRange": "HSE-14216 to HSE-14218",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-227B",
+  "sourceDoc": "OSHA 3886: Recommended Practices for Safety and Health Programs in Construction",
+  "idRange": "HSE-14219 to HSE-14222",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-228B",
+  "sourceDoc": "OSHA 3970: Using Leading Indicators to Improve Safety and Health Outcomes",
+  "idRange": "HSE-14223 to HSE-14227",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-232B",
+  "sourceDoc": "UK HSE INDG401(rev2): Working at height - A brief guide",
+  "idRange": "HSE-14228 to HSE-14229",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-241B",
+  "sourceDoc": "UK HSE HSG254: Developing process safety indicators",
+  "idRange": "HSE-14230 to HSE-14233",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-242B",
+  "sourceDoc": "UK HSE HSG48: Reducing error and influencing behaviour",
+  "idRange": "HSE-14234 to HSE-14240",
+  "loadedCount": 7,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-243B",
+  "sourceDoc": "IOGP Report 459: IOGP Life-Saving Rules",
+  "idRange": "HSE-14241 to HSE-14246",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-248B",
+  "sourceDoc": "Procedural Guidelines - Direct Sun and Heat Stress (Ministry of Human Resources and Social Development)",
+  "idRange": "HSE-14247 to HSE-14251",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-251B",
+  "sourceDoc": "ISO 45001: A Trade Union Guide (European Trade Union Confederation)",
+  "idRange": "HSE-14252 to HSE-14254",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-252B",
+  "sourceDoc": "ISO 45001 Questions and Answers (ISO/TC 283 and UNIDO)",
+  "idRange": "HSE-14255 to HSE-14259",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-253B",
+  "sourceDoc": "ISO management standard for Occupational Health and Safety, ISO 45001:2018, is published! (Kiwa Group)",
+  "idRange": "HSE-14260 to HSE-14261",
+  "loadedCount": 2,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-258B",
+  "sourceDoc": "Managing contractors: A guide for employers (HSG159)",
+  "idRange": "HSE-14262 to HSE-14266",
+  "loadedCount": 5,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-260B",
+  "sourceDoc": "IOGP Process Safety Fundamentals A1 Poster and 1 more",
+  "idRange": "HSE-14267 to HSE-14274",
+  "loadedCount": 8,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-261B",
+  "sourceDoc": "Guide to Occupational Hazard Benefits, Social Insurance System 1445 H",
+  "idRange": "HSE-14275 to HSE-14278",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-262B",
+  "sourceDoc": "Injured Person's Rights under the Social Insurance Law (2023 AD)",
+  "idRange": "HSE-14279 to HSE-14281",
+  "loadedCount": 3,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-263B",
+  "sourceDoc": "Executive Regulation For Noise (MEWA)",
+  "idRange": "HSE-14282 to HSE-14287",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-264B",
+  "sourceDoc": "Identifying Hazard Control Options: The Hierarchy of Controls",
+  "idRange": "HSE-14288 to HSE-14291",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-265B",
+  "sourceDoc": "Managing Psychosocial Hazards at Work Code of Practice (SafeWork SA, Australia)",
+  "idRange": "HSE-14292 to HSE-14297",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-266B",
+  "sourceDoc": "Executive Regulation For Air Quality (MEWA)",
+  "idRange": "HSE-14298 to HSE-14303",
+  "loadedCount": 6,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-267C",
+  "sourceDoc": "Executive Regulations For the Protection of Aqueous Media from Pollution (NCEC) and 1 more",
+  "idRange": "HSE-14304 to HSE-14312",
+  "loadedCount": 9,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-268B",
+  "sourceDoc": "Executive Regulation For the Prevention and Remediation of Soil Pollution (NCEC)",
+  "idRange": "HSE-14313 to HSE-14316",
+  "loadedCount": 4,
+  "status": "approved"
+ },
+ {
+  "batchId": "BATCH-270B",
+  "sourceDoc": "Royal Commission Environmental Regulations 2015, Volume II: Environmental Permit Program",
+  "idRange": "HSE-14317 to HSE-14321",
+  "loadedCount": 5,
+  "status": "approved"
  }
 ]

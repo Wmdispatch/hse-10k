@@ -1,22 +1,28 @@
 {
   "name": "hse-10k",
   "private": true,
-  "version": "3.0.0",
+  "version": "4.0.0",
   "type": "module",
   "description": "HSE 10K: verified HSE question bank and Master Series reader (web, desktop install, Android APK)",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0",
-    "cap:sync": "vite build && npx cap sync"
+    "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/core": "^6.2.4",
+    "@capacitor/filesystem": "^6.0.4",
+    "@capacitor/share": "^6.0.4",
+    "@fontsource/dm-sans": "^6.0.1",
+    "@fontsource/manrope": "^6.0.0",
     "@supabase/supabase-js": "^2.120.0",
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@capacitor/cli": "^6.2.4",
     "@vitejs/plugin-react": "^4.3.3",
     "vite": "^5.4.10"
   }

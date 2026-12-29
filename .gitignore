@@ -3,3 +3,9 @@ dist/
 android/
 .DS_Store
 .bug-hunter/
+apk/
+test-output/
+*.apk
+*.jks
+*.keystore
+*.p12

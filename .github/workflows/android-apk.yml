@@ -1,17 +1,26 @@
 name: Build Android APK
 
-# The APK only opens the website, so it is rebuilt only when its own settings change
+# The APK holds the whole app and the question bank, so it works with no internet.
+# This workflow builds it and tests it on a virtual phone in airplane mode.
+# The result is not signed: the signing key is never stored on GitHub (see README).
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "claude/**"]
     paths:
-      - "capacitor.config.json"
-      - "public/offline.html"
       - ".github/workflows/android-apk.yml"
+      - "android-res/**"
+      - "capacitor.config.json"
+      - "index.html"
+      - "package.json"
+      - "package-lock.json"
+      - "public/**"
+      - "src/**"
+      - "tools/**"
+      - "vite.config.js"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   apk:
@@ -21,36 +30,59 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 17
-      - name: Install app packages
-        run: |
-          npm install
-          npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
-      - name: Build web app
-        run: npm run build
+      - run: npm ci
       - name: Create Android project
-        run: |
-          npx cap add android
-          npx cap sync android
-      - name: Build APK
+        run: tools/prepare_android.sh ${{ github.run_number }} 4.0.${{ github.run_number }}
+      - name: Build APKs
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
-      - name: Rename APK
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk HSE10K.apk
-      - name: Keep APK as download on the Actions run
-        uses: actions/upload-artifact@v4
+          ./gradlew assembleDebug assembleRelease --no-daemon
+          mkdir ../apk
+          cp app/build/outputs/apk/debug/app-debug.apk ../apk/HSE10K-test.apk
+          cp app/build/outputs/apk/release/app-release-unsigned.apk ../apk/HSE10K-unsigned.apk
+      - uses: actions/upload-artifact@v4
         with:
           name: HSE10K-apk
-          path: HSE10K.apk
-      - name: Publish APK on the Releases page
-        uses: softprops/action-gh-release@v2
+          path: apk/
+
+  offline-test:
+    needs: apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        api-level: [30, 34]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
         with:
-          tag_name: apk-${{ github.run_number }}
-          name: HSE 10K Android build ${{ github.run_number }}
-          body: Install HSE10K.apk on your Android phone. Allow installs from this source when Android asks.
-          files: HSE10K.apk
+          name: HSE10K-apk
+          path: apk
+      - name: Allow the virtual phone to run fast
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Install test tool
+        run: mkdir -p /tmp/pw && npm install --prefix /tmp/pw playwright@1.49
+      - name: Test on a virtual phone in airplane mode
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api-level }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_5
+          disable-animations: true
+          script: NODE_PATH=/tmp/pw/node_modules node tools/offline_test.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: offline-test-android-api-${{ matrix.api-level }}
+          path: test-output/
