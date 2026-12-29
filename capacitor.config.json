@@ -1,6 +1,6 @@
 {
   "appId": "com.wmdispatch.hse10k.offline",
-  "appName": "HSE 10K Offline",
+  "appName": "HSE 10K",
   "webDir": "dist",
   "server": {
     "androidScheme": "https"
