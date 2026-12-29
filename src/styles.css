@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
-
 :root {
   font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   color-scheme: dark;
@@ -936,3 +934,6 @@ img { max-width: 100%; display: block; }
 .link-btn { border: 0; background: none; color: var(--gold); font-weight: 700; cursor: pointer; padding: 0; }
 .sync-form { max-width: 420px; }
 .sync-panel { margin-bottom: 18px; }
+
+.question-note { color: var(--gold); overflow-wrap: anywhere; }
+.question-note strong { font-weight: 700; }

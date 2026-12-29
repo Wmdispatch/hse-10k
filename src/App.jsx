@@ -6,6 +6,8 @@ import {
   Sun, Target, Trophy, Upload, User, X
 } from 'lucide-react';
 import batchesData from './data/batches.json';
+import { checkForNewBank, loadBank } from './services/bankService.js';
+import { isNative } from './services/platform.js';
 import {
   exportProgressJson, loadCustomQuestions, loadState, parseProgressBackup,
   saveCustomQuestions, saveState
@@ -108,16 +110,46 @@ export default function App() {
     } catch { /* storage blocked */ }
   }, []);
 
-  // Load the verified question bank (kept outside the app code so it caches for offline use)
+  // Load the verified question bank. The Android app carries it inside the APK, so this needs no internet there.
+  const bankVersion = useRef(0);
   useEffect(() => {
-    fetch(`${BASE}data/questions.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.json();
+    loadBank(BASE)
+      .then(({ version, questions }) => {
+        bankVersion.current = version;
+        setBank(questions);
       })
-      .then((data) => setBank(data))
-      .catch(() => setLoadError('The question bank could not be loaded. Check your connection and reload once; after that it works offline.'));
+      .catch(() => setLoadError(isNative
+        ? 'The question bank could not be opened. Close the app and open it again.'
+        : 'The question bank could not be loaded. Check your connection and reload once; after that it works offline.'));
   }, []);
+
+  // Android app only: when there is internet, look for a newer question bank on the website and keep it on the phone.
+  const bankLoaded = !!bank;
+  useEffect(() => {
+    if (!isNative || !bankLoaded) return undefined;
+    let busy = false;
+    const look = async () => {
+      if (busy || document.visibilityState !== 'visible') return;
+      busy = true;
+      try {
+        const next = await checkForNewBank(bankVersion.current);
+        if (next) {
+          bankVersion.current = next.version;
+          setBank(next.questions);
+          notify(`Question bank updated: ${next.questions.length.toLocaleString()} questions.`);
+        }
+      } finally {
+        busy = false;
+      }
+    };
+    look();
+    window.addEventListener('online', look);
+    document.addEventListener('visibilitychange', look);
+    return () => {
+      window.removeEventListener('online', look);
+      document.removeEventListener('visibilitychange', look);
+    };
+  }, [bankLoaded]);
 
   useEffect(() => {
     const ok = saveState(state);
@@ -259,7 +291,7 @@ export default function App() {
     });
     return [...map.values()]
       .sort((a, b) => b.count - a.count)
-      .map((t, i) => ({ name: t.name, count: t.count, doc: [...t.sources].join(', '), accent: ACCENTS[i % 3] }));
+      .map((t, i) => ({ name: t.name, count: t.count, doc: t.sources.size > 3 ? `${t.sources.size} documents` : [...t.sources].join(', '), accent: ACCENTS[i % 3] }));
   }, [allQuestions]);
 
   const sources = useMemo(() => {
@@ -272,7 +304,7 @@ export default function App() {
     return [...map.values()].sort((a, b) => b.count - a.count);
   }, [allQuestions]);
 
-  const allBatches = useMemo(() => [...batchesData, ...(state.customBatches || [])], [state.customBatches]);
+  const allBatches = useMemo(() => [...(state.customBatches || []), ...batchesData], [state.customBatches]);
 
   const navigate = (nextPage) => {
     setPage(nextPage);
@@ -535,7 +567,7 @@ export default function App() {
               ) : (
                 <>
                   <h3>Loading the verified question bank...</h3>
-                  <p style={{ color: 'var(--muted)' }}>First load only. After this the app works offline.</p>
+                  <p style={{ color: 'var(--muted)' }}>{isNative ? 'This takes a moment.' : 'First load only. After this the app works offline.'}</p>
                 </>
               )}
             </section>
@@ -586,7 +618,13 @@ export default function App() {
           {page === 'settings' && (
             <SettingsScreen
               state={state} setState={setState} notify={notify}
-              onExport={() => { exportProgressJson(state); notify('Progress backup downloaded.'); }}
+              onExport={async () => {
+                try {
+                  notify(await exportProgressJson(state));
+                } catch {
+                  notify('The backup could not be saved. Try again.');
+                }
+              }}
               onRestore={handleRestoreBackup}
               account={account} syncInfo={syncInfo} actions={accountActions} recoveryMode={recoveryMode}
             />
@@ -792,6 +830,7 @@ function QuestionBankScreen({ allQuestions, allBatches, topics, startSession, on
     return matchesDiff && matchesSearch;
   }), [allQuestions, diffFilter, term]);
 
+  const [batchLimit, setBatchLimit] = useState(10);
   const shownTopics = showAll ? topics : topics.slice(0, 9);
 
   return (
@@ -803,7 +842,7 @@ function QuestionBankScreen({ allQuestions, allBatches, topics, startSession, on
           <p>Pick a topic, or search and filter, then practice a random set from your selection.</p>
         </div>
         <div>
-          <input ref={fileRef} type="file" accept=".json" style={{ display: 'none' }} onChange={onImportBatch} />
+          <input ref={fileRef} type="file" accept={isNative ? undefined : '.json'} style={{ display: 'none' }} onChange={onImportBatch} />
           <button className="btn btn-outline" onClick={() => fileRef.current?.click()}>
             <Upload size={15} /> Import JSON Batch
           </button>
@@ -863,7 +902,7 @@ function QuestionBankScreen({ allQuestions, allBatches, topics, startSession, on
               <tr><th>Batch</th><th>Source Document</th><th>Question IDs</th><th>Questions</th><th>Status</th></tr>
             </thead>
             <tbody>
-              {allBatches.map((b) => (
+              {allBatches.slice(0, batchLimit).map((b) => (
                 <tr key={b.batchId}>
                   <td><b>{b.batchId}</b></td>
                   <td style={{ color: 'var(--muted)' }}>{b.sourceDoc}</td>
@@ -879,6 +918,11 @@ function QuestionBankScreen({ allQuestions, allBatches, topics, startSession, on
             </tbody>
           </table>
         </div>
+        {allBatches.length > batchLimit && (
+          <div style={{ textAlign: 'center', paddingTop: 12 }}>
+            <button className="btn btn-outline btn-small" onClick={() => setBatchLimit((l) => l + 50)}>Show more ({allBatches.length - batchLimit} left)</button>
+          </div>
+        )}
       </section>
     </>
   );
@@ -1044,6 +1088,7 @@ function QuizSessionScreen({
               <b>Why this is correct</b>
               <p>{q.explanation}</p>
               {q.source_quote && <p style={{ fontStyle: 'italic', opacity: 0.85 }}>&ldquo;{q.source_quote}&rdquo;</p>}
+              {q.notes && <p className="question-note"><strong>Note:</strong> {q.notes}</p>}
               <div style={{ marginTop: 10, paddingTop: 8, borderTop: '1px solid var(--line)', fontWeight: 700, fontSize: 12.5 }}>
                 Source: {q.source_abbr}, {q.section}, p. {q.page}{q.pdf_page ? ` (PDF p. ${q.pdf_page})` : ''}
               </div>
@@ -1154,6 +1199,7 @@ function ResultsScreen({ result, navigate, startSession }) {
                 {!ok && picked !== undefined && <small style={{ display: 'block', color: '#e28e95' }}>Your answer: {q.options[picked]}</small>}
                 <small style={{ display: 'block', color: 'var(--olive2)', fontWeight: 700 }}>Correct answer: {q.options[q.correct_option_index]}</small>
                 <small style={{ display: 'block', color: 'var(--muted)', marginTop: 4 }}>{q.explanation}</small>
+                {q.notes && <small className="question-note" style={{ display: 'block', marginTop: 4 }}><strong>Note:</strong> {q.notes}</small>}
                 <small style={{ display: 'block', color: 'var(--muted)', marginTop: 4 }}>Source: {q.source_abbr}, {q.section}, p. {q.page}</small>
               </div>
             );
@@ -1262,6 +1308,10 @@ function LearningManagementScreen({ allQuestions, state, incorrectIds, toggleBoo
 
 /* ==================== GROUP F: DOCUMENT LIBRARY & WARM IVORY PDF READER ==================== */
 function SourceLibraryScreen({ sources, startSession }) {
+  const [search, setSearch] = useState('');
+  const [limit, setLimit] = useState(30);
+  const term = search.trim().toLowerCase();
+  const list = sources.filter((s) => !term || `${s.abbr} ${s.title} ${s.category}`.toLowerCase().includes(term));
   return (
     <>
       <div className="page-heading">
@@ -1271,8 +1321,15 @@ function SourceLibraryScreen({ sources, startSession }) {
           <p>Every question in the bank was checked word for word against one of these documents.</p>
         </div>
       </div>
+      <div className="toolbar">
+        <div className="search-box">
+          <Search size={16} />
+          <input placeholder="Search by number or title, for example GI 2.100..." value={search} onChange={(e) => { setSearch(e.target.value); setLimit(30); }} />
+        </div>
+      </div>
+      {list.length === 0 && <p style={{ color: 'var(--muted)' }}>No matching document.</p>}
       <div className="grid-3">
-        {sources.map((s, i) => (
+        {list.slice(0, limit).map((s, i) => (
           <div key={s.abbr} className="panel" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 12 }}>
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
@@ -1288,6 +1345,11 @@ function SourceLibraryScreen({ sources, startSession }) {
           </div>
         ))}
       </div>
+      {list.length > limit && (
+        <div style={{ textAlign: 'center', paddingTop: 14 }}>
+          <button className="btn btn-outline btn-small" onClick={() => setLimit((l) => l + 30)}>Show more ({list.length - limit} left)</button>
+        </div>
+      )}
     </>
   );
 }
@@ -1469,7 +1531,7 @@ function SettingsScreen({ state, setState, notify, onExport, onRestore, account,
               <b>Restore from backup</b>
               <small style={{ display: 'block', color: 'var(--muted)' }}>Replaces the progress on this device</small>
             </div>
-            <input ref={restoreRef} type="file" accept=".json" style={{ display: 'none' }} onChange={(e) => { const f = e.target.files?.[0]; if (f) onRestore(f); e.target.value = ''; }} />
+            <input ref={restoreRef} type="file" accept={isNative ? undefined : '.json'} style={{ display: 'none' }} onChange={(e) => { const f = e.target.files?.[0]; if (f) onRestore(f); e.target.value = ''; }} />
             <button className="btn btn-outline btn-small" onClick={() => restoreRef.current?.click()}><Upload size={14} /> Restore</button>
           </div>
           <div className="setting-row">
@@ -1477,14 +1539,14 @@ function SettingsScreen({ state, setState, notify, onExport, onRestore, account,
               <HelpCircle size={18} style={{ color: 'var(--olive2)' }} />
               <div>
                 <b>Offline use</b>
-                <small style={{ display: 'block', color: 'var(--muted)' }}>After the first load, questions and the Master Series work without internet.</small>
+                <small style={{ display: 'block', color: 'var(--muted)' }}>{isNative ? 'All questions and the Master Series are inside this app. They work without internet from the first time you open it.' : 'After the first load, questions and the Master Series work without internet.'}</small>
               </div>
             </div>
           </div>
           <div className="setting-row">
             <div>
               <b>App version</b>
-              <small style={{ display: 'block', color: 'var(--muted)' }}>Updates install by themselves when the app opens with internet.</small>
+              <small style={{ display: 'block', color: 'var(--muted)' }}>{isNative ? 'New questions arrive by themselves when the app opens with internet. A new app version needs a new APK.' : 'Updates install by themselves when the app opens with internet.'}</small>
             </div>
             <span className="tag olive">{APP_VERSION}</span>
           </div>

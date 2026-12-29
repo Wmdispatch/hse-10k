@@ -1,3 +1,5 @@
+import { isNative } from './platform.js';
+
 // Progress is kept small (answers, bookmarks, history) under one key.
 // Imported questions are kept under a separate key so a large import
 // can never block progress from saving.
@@ -82,15 +84,40 @@ export function saveCustomQuestions(list) {
   }
 }
 
-export function exportProgressJson(state) {
+// Saves a backup file and returns a message for the user.
+export async function exportProgressJson(state) {
   const { customQuestions, ...rest } = state;
-  const blob = new Blob([JSON.stringify(rest, null, 2)], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
+  const text = JSON.stringify(rest, null, 2);
+  const now = new Date();
+  const name = `hse10k-progress-backup-${now.toISOString().slice(0, 10)}.json`;
+  if (isNative) return exportOnPhone(name.replace('.json', `-${now.getTime()}.json`), text);
+  const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
   const a = document.createElement('a');
   a.href = url;
-  a.download = `hse10k-progress-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = name;
   a.click();
   URL.revokeObjectURL(url);
+  return 'Progress backup downloaded.';
+}
+
+// Browser downloads do not work inside an Android app. Save to the phone's Documents folder,
+// which stays when the app is removed, then offer to send a copy elsewhere (Drive, WhatsApp, email).
+async function exportOnPhone(name, text) {
+  const { Filesystem, Directory, Encoding } = await import('@capacitor/filesystem');
+  const { Share } = await import('@capacitor/share');
+  let inDocuments = false;
+  try {
+    await Filesystem.writeFile({ path: name, data: text, directory: Directory.Documents, encoding: Encoding.UTF8 });
+    inDocuments = true;
+  } catch { /* some phones refuse; the share step below still works */ }
+  const { uri } = await Filesystem.writeFile({ path: name, data: text, directory: Directory.Cache, encoding: Encoding.UTF8 });
+  try {
+    await Share.share({ title: 'HSE 10K progress backup', files: [uri], dialogTitle: 'Send a copy of your backup' });
+  } catch (e) {
+    // Closing the share screen is not a failure when the file is already in Documents
+    if (!inDocuments) throw e;
+  }
+  return inDocuments ? `Backup saved in Documents: ${name}` : 'Backup shared.';
 }
 
 // Restores a backup made with exportProgressJson. Returns the merged state or null.

@@ -1,11 +1,9 @@
 {
-  "appId": "com.wmdispatch.hse10k",
-  "appName": "HSE 10K",
+  "appId": "com.wmdispatch.hse10k.offline",
+  "appName": "HSE 10K Offline",
   "webDir": "dist",
   "server": {
-    "url": "https://wmdispatch.github.io/hse-10k/",
-    "androidScheme": "https",
-    "errorPath": "offline.html"
+    "androidScheme": "https"
   },
   "android": {
     "backgroundColor": "#191B15"
