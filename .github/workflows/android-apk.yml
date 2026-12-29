@@ -101,7 +101,7 @@ jobs:
       - run: |
           for d in files/offline-test-*; do tar czf "$(basename "$d").tar.gz" -C "$d" .; done
           gh release create "build-${{ github.run_number }}" --draft --target "$GITHUB_SHA" \
-            --title "HSE 10K Offline build ${{ github.run_number }} (not signed)" \
+            --title "HSE 10K build ${{ github.run_number }} (not signed)" \
             --notes "Offline test result: ${{ needs.offline-test.result }}" \
             files/HSE10K-apk/HSE10K-unsigned.apk offline-test-*.tar.gz
         env:
