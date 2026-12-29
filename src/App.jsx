@@ -316,7 +316,9 @@ export default function App() {
   const totalAttempted = attemptEntries.length;
   const totalCorrect = attemptEntries.filter(([, a]) => a.correct).length;
   const accuracy = totalAttempted ? Math.round((totalCorrect / totalAttempted) * 100) : 0;
-  const incorrectIds = attemptEntries.filter(([, a]) => !a.correct).map(([id]) => id);
+  // Answers to questions later removed from the bank stay in the saved progress, but can't be reviewed again
+  const knownIds = useMemo(() => new Set(allQuestions.map((q) => q.id)), [allQuestions]);
+  const incorrectIds = attemptEntries.filter(([id, a]) => !a.correct && knownIds.has(id)).map(([id]) => id);
   const bankSize = allQuestions.length || 1;
   const masterPct = Math.min(100, Math.round((totalAttempted / bankSize) * 100));
   const { today: todayCount, streak: streakDays } = studyStats(state.attempts);

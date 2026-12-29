@@ -1,6 +1,6 @@
 # HSE 10K
 
-HSE study app: 6,871 verified multiple-choice questions from 244 source documents, plus the HSE Manager Master Series (1,599 questions with model answers, 11 volumes) in reading mode. Works in the browser, installs on a desktop, and builds as an Android APK. Not affiliated with Saudi Aramco.
+HSE study app: 6,860 verified multiple-choice questions from 245 source documents, plus the HSE Manager Master Series (1,599 questions with model answers, 11 volumes) in reading mode. Works in the browser, installs on a desktop, and builds as an Android APK. Not affiliated with Saudi Aramco.
 
 ## What is inside
 - `public/data/questions.json`: the verified question bank (24 study topics, each question with source, section, page and quote).
@@ -11,7 +11,7 @@ HSE study app: 6,871 verified multiple-choice questions from 244 source document
 Progress (answers, saved questions, session history) is stored on the device. Use Settings > Export to make a backup and Settings > Restore to load it on another device.
 
 ## Update the question bank
-1. Run `python3 tools/build_bank.py VERSION P1.json P2.json` with the current bank index files. `VERSION` must be higher than the number in `public/data/bank_version.json`, for example `2026122901` (date plus a two-digit counter).
+1. Run `python3 tools/build_bank.py VERSION P1.json P2.json` with the current bank index files. `VERSION` must be higher than the number in `public/data/bank_version.json`, for example `2026122902` (date plus a two-digit counter).
 2. If a new source document has no study topic yet, the script stops and names it. Add it to `tools/topic_map.json`.
 3. Push to `main`. The website shows the new bank, and installed Android apps download it the next time they open with internet.
 

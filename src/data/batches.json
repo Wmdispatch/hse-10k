@@ -1,16 +1,16 @@
 [
  {
   "batchId": "BATCH-000-PILOT",
-  "sourceDoc": "Saudi Aramco Construction Safety Manual",
+  "sourceDoc": "Saudi Aramco Construction Safety Manual, Chapter I-4 Work Permit System and Stop Work Authority and 1 more",
   "idRange": "HSE-00001 to HSE-00050",
-  "loadedCount": 49,
+  "loadedCount": 40,
   "status": "approved"
  },
  {
   "batchId": "BATCH-001",
   "sourceDoc": "Saudi Aramco Construction Safety Manual and 1 more",
   "idRange": "HSE-00051 to HSE-00550",
-  "loadedCount": 489,
+  "loadedCount": 487,
   "status": "approved"
  },
  {
